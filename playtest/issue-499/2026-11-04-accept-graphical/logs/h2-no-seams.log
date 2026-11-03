@@ -1,0 +1,5 @@
+# AC4: a game protocol without --debug-seams exits nonzero and writes no run folder
+$ godot --headless --path game -s test/integration/run_protocol.gd -- --protocol=paint --run-dir=<scratch>/nofolder
+exit=2
+integration: the debug seams are off; game protocols run only against the debug build with --debug-seams (verification.md H2).
+run folder: not written

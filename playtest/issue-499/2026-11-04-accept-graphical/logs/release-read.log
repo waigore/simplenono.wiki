@@ -1,0 +1,8 @@
+# AC3: the resolver's release read on the judged tree, exported conditions
+# dev manifest (res://../assets/manifest.json) absent; the export script's copy present
+# godot --headless --path <copy>/game --script probe_release_read.gd
+PROBE manifest_path=res://release/asset_manifest.json
+PROBE dev_manifest_exists=false
+PROBE ids=406 resolved=406 failed=0
+ERROR: AssetResolver: unresolved asset id no.such.asset.id (unknown, draft, or deprecated)
+PROBE unknown_id_returns_null=true

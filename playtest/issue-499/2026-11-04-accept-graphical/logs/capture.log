@@ -1,0 +1,71 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M5 (Apple9)
+
+SEV level=info event=session-start time=1793737275.797 session=issue-499-accept build=main@eb6627f story=ACC.G3 message=
+capture: pack accepted=200 rejected=0
+capture: PASS pack: all 200 puzzles load
+TEL event=reset time=1793737275.911 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+TEL event=reset time=1793737275.911 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+TEL event=reset time=1793737275.911 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+capture: PASS A1: the shell owns one resolver
+capture: manifest_path=res://../assets/manifest.json
+capture: PASS A1: the read is one of the two shipped paths (res://../assets/manifest.json)
+capture: pictures ids=400 resolved=400 missing=0
+capture: PASS G3: every picture ID the pack names resolves
+ERROR: AssetResolver: unresolved asset id no.such.asset.id (unknown, draft, or deprecated)
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _fail (res://presentation/asset_resolver.gd:117)
+       [1] resolve (res://presentation/asset_resolver.gd:83)
+       [2] _judge_manifest_read (res://probe_accept_499.gd:117)
+       [3] _run (res://probe_accept_499.gd:78)
+       [4] _settle (res://probe_accept_499.gd:248)
+SEV level=error event=engine time=1793737278.559 session=issue-499-accept build=main@eb6627f story=ACC.G3 message=AssetResolver: unresolved asset id no.such.asset.id (unknown, draft, or deprecated) (core/variant/variant_utility.cpp:1023)
+capture: PASS A3: an unknown ID fails loudly and returns null
+capture: PASS P1: the app start position is the gallery
+capture: gallery tiles=200 entries=200
+capture: PASS G3: all 200 puzzles list in the gallery
+capture: PASS G3: every listed puzzle has a tile
+capture: shot 01-gallery-app-start -> /Users/waigore/Documents/GitHub/simplenono_all/1/docs/playtest/evidence/issue-499/2026-11-04-accept-graphical/screenshots/01-gallery-app-start.png (error 0)
+TEL event=open time=1793737278.577 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+capture: PASS DBG.3: pack-004 opens from the gallery
+TEL event=ready time=1793737278.579 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+TEL event=commit time=1793737278.579 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+capture: PASS P1: the puzzle screen shows
+capture: PASS P1: marks are allowed after get-set-ready
+capture: PASS P1: pack-004 has a clear cell to fill
+TEL event=mark time=1793737278.608 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+TEL event=commit time=1793737278.609 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+capture: PASS P1: a real tap fills the clear cell
+capture: shot 02-puzzle-open-picture -> /Users/waigore/Documents/GitHub/simplenono_all/1/docs/playtest/evidence/issue-499/2026-11-04-accept-graphical/screenshots/02-puzzle-open-picture.png (error 0)
+TEL event=leave time=1793737278.658 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+TEL event=commit time=1793737278.658 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+capture: PASS P1: C1 Leave returns to the gallery
+capture: PASS P1: the attempt closed
+capture: PASS P1: the gallery shows the tile
+capture: tile pack-004 status=In progress
+capture: PASS P1: the tile reads in progress
+capture: shot 03-gallery-after-leave -> /Users/waigore/Documents/GitHub/simplenono_all/1/docs/playtest/evidence/issue-499/2026-11-04-accept-graphical/screenshots/03-gallery-after-leave.png (error 0)
+TEL event=open time=1793737278.714 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+capture: PASS S3: C1 opens the tile again
+TEL event=ready time=1793737278.716 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+TEL event=commit time=1793737278.716 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+capture: PASS P3: the reopened puzzle shows
+TEL event=leave time=1793737278.727 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+TEL event=commit time=1793737278.727 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+TEL event=open time=1793737278.765 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+capture: PASS DBG.3: pack-003 opens for the solve
+TEL event=ready time=1793737278.767 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+TEL event=commit time=1793737278.767 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+TEL event=solved time=1793737278.820 session=issue-499-accept build=main@eb6627f story=ACC.G3 outcome=pass
+capture: solve signal=false view=result
+capture: PASS P1: the shipped fills solve pack-003
+capture: PASS G3: the solved puzzle's stored picture resolves for the reveal
+capture: shot 04-result-picture -> /Users/waigore/Documents/GitHub/simplenono_all/1/docs/playtest/evidence/issue-499/2026-11-04-accept-graphical/screenshots/04-result-picture.png (error 0)
+capture: PASS P1: Back from the result returns to the gallery
+capture: PASS G3: the completed puzzle has a gallery tile
+capture: PASS G3: the completed tile draws the catalogued picture
+capture: shot 05-gallery-after-back -> /Users/waigore/Documents/GitHub/simplenono_all/1/docs/playtest/evidence/issue-499/2026-11-04-accept-graphical/screenshots/05-gallery-after-back.png (error 0)
+capture: state dump /Users/waigore/Documents/GitHub/simplenono_all/1/docs/playtest/evidence/issue-499/2026-11-04-accept-graphical/logs/state-pack-003.json
+capture: RESULT pass (5 shots, 0 checks failed)
+SEV level=info event=session-end time=1793737278.966 session=issue-499-accept build=main@eb6627f story=ACC.G3 message=

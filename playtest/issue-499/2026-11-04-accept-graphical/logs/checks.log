@@ -1,0 +1,29 @@
+# AC5: static release-asset check on this tree
+$ python3 .github/scripts/check_release_assets.py
+Release assets: 0 error(s).
+exit=0
+
+# its unit tests
+$ python3 .github/scripts/tests/test_check_release_assets.py
+----------------------------------------------------------------------
+Ran 16 tests in 0.026s
+
+OK
+
+# AC1: spec lint
+$ python3 .github/scripts/spec_lint.py
+  WARNING: specs/view/glossary.md:12 [glossary] 'Diagram' is also defined in specs/technical/glossary.md; define it once and link
+Spec lint: 0 error(s), 1 warning(s) across 9 checks.
+
+# AC7: .gitignore
+$ git check-ignore -v build/release/Windows/simplenono.exe
+.gitignore:24:build/release/	build/release/Windows/simplenono.exe
+# AC5 negative case: a manifest entry whose file and .import sidecar are missing
+$ mv <copy>/game/assets/puzzle-pictures/pack-000-pixel.png{,.import} away; python3 .github/scripts/check_release_assets.py
+ERROR: assets/manifest.json: 01a17720-ca00-7255-80b3-eb4ab429fc0b has no file or .import sidecar: res://assets/puzzle-pictures/pack-000-pixel.png
+Release assets: 1 error(s).
+exit=1
+
+# restore and re-run on the same copy
+Release assets: 0 error(s).
+exit=0

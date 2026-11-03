@@ -1,0 +1,28 @@
+# AC7: a real export run (desktop presets; Android Release needs the PO keystore)
+$ RELEASE_PRESETS="Linux Windows macOS" .github/scripts/export_release.sh <scratch>/build/release
+  --- Linux -> <scratch>/build/release/Linux/simplenono.x86_64
+  --- Windows -> <scratch>/build/release/Windows/simplenono.exe
+  --- macOS -> <scratch>/build/release/macOS/simplenono.zip
+  script exit=0
+
+# outputs written in one run
+./Linux/simplenono.pck
+./Linux/simplenono.x86_64
+./macOS/simplenono.zip
+./Windows/simplenono.exe
+./Windows/simplenono.pck
+
+# the repo is left with no export copy: game/release/ is removed on exit
+ls: game/release: No such file or directory
+
+# AC3: the exported macOS release packs the ADR-0008 manifest, not the dev path
+pck size: 153210512 bytes
+release/asset_manifest.json in PCK: True
+a catalogued picture in PCK: True
+
+# AC3/AC6: the exported macOS release runs and exits clean (release build, no seams)
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+
+# AC3: with the dev manifest absent, the resolver reads the in-build copy — 406/406 IDs
+  (same tree, exported-condition probe: dev manifest removed, release copy present)
