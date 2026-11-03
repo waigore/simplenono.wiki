@@ -1,0 +1,10 @@
+== pack-178 derive
+{"square":"game/assets/puzzle-pictures/pack-178-generated.png","square_size":[1024,1024],"pixel":"/tmp/opencode/pack-178-derive.png","size":15,"steps":[{"operation":"flatten vignette","method":"outer frame set to the median colour of the outer ring","band_percent":5.0,"band_pixels":51,"ring_percent":1.0,"ring_pixels":10,"background_rgb":[194,199,205]},{"operation":"BOX downsample","resample":"box","to":"15x15","alpha":"composited over white"}],"filled":67,"in_band":true,"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"verdict":"pass"}
+pack-178 byte-identical to the committed pixel
+== pack-178 judge
+{"row_clues":[[],[],[],[6],[8],[9],[1,3,1],[9],[10],[2],[9],[9],[],[],[]],"col_clues":[[],[],[1],[5,2],[3,2,2],[3,2,2],[9],[9],[6,2],[3,2,2],[2,2,2],[4,2],[],[],[]],"filled":67,"in_band":true,"band":[56,101],"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"pixel":"game/assets/puzzle-pictures/pack-178-pixel.png","size":15,"verdict":"pass"}
+== pack-179 derive
+{"square":"game/assets/puzzle-pictures/pack-179-generated.png","square_size":[1024,1024],"pixel":"/tmp/opencode/pack-179-derive.png","size":15,"steps":[{"operation":"flatten vignette","method":"outer frame set to the median colour of the outer ring","band_percent":5.0,"band_pixels":51,"ring_percent":1.0,"ring_pixels":10,"background_rgb":[213,217,221]},{"operation":"BOX downsample","resample":"box","to":"15x15","alpha":"composited over white"}],"filled":69,"in_band":true,"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"verdict":"pass"}
+pack-179 byte-identical to the committed pixel
+== pack-179 judge
+{"row_clues":[[],[],[],[4],[4],[4,7],[4,6],[4,7],[4,6],[4,7],[4],[4],[],[],[]],"col_clues":[[],[],[9],[9],[9],[9],[],[5],[5],[5],[5],[5],[5],[1,1,1],[]],"filled":69,"in_band":true,"band":[56,101],"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"pixel":"game/assets/puzzle-pictures/pack-179-pixel.png","size":15,"verdict":"pass"}

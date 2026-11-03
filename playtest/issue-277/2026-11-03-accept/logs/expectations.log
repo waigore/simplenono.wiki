@@ -1,0 +1,2 @@
+pack-178 67 1 True True True True | masses [67] holes 4 | pixel look {'warm_percent': 0.0, 'luma_mean': 158.5, 'luma_p5': 61.1, 'luma_p95': 208.5} | square look {'warm_percent': 0.0, 'luma_mean': 158.7, 'luma_p5': 56.0, 'luma_p95': 210.4}
+pack-179 69 1 True True True True | masses [36, 33] holes 0 | pixel look {'warm_percent': 0.0, 'luma_mean': 175.6, 'luma_p5': 78.1, 'luma_p95': 219.4} | square look {'warm_percent': 0.0, 'luma_mean': 175.8, 'luma_p5': 64.9, 'luma_p95': 221.7}
