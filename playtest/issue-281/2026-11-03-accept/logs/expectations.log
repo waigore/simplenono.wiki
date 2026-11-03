@@ -1,0 +1,9 @@
+pack-192 131 1 True True True True | class multi-subject and/or holed / None | masses [121, 10] holes 23 | luma {'filled_min': 42.8, 'filled_max': 116.0, 'filled_mean': 77.9, 'background_min': 128.2, 'background_max': 221.4, 'background_mean': 201.5}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 161.0, 'luma_p5': 57.8, 'luma_p95': 214.5} | square look {'warm_percent': 0.0, 'luma_mean': 161.7, 'luma_p5': 50.9, 'luma_p95': 219.4}
+pack-193 126 1 True True True True | class single-subject / None | masses [112, 14] holes 16 | luma {'filled_min': 71.1, 'filled_max': 125.1, 'filled_mean': 91.0, 'background_min': 129.3, 'background_max': 229.0, 'background_mean': 217.1}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 177.4, 'luma_p5': 76.9, 'luma_p95': 228.0} | square look {'warm_percent': 0.0, 'luma_mean': 177.5, 'luma_p5': 74.1, 'luma_p95': 229.0}
+pack-194 139 1 True True True True | class multi-subject and/or holed / None | masses [139] holes 0 | luma {'filled_min': 58.5, 'filled_max': 127.0, 'filled_mean': 93.6, 'background_min': 128.7, 'background_max': 223.3, 'background_mean': 201.3}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 163.9, 'luma_p5': 76.9, 'luma_p95': 219.7} | square look {'warm_percent': 0.02, 'luma_mean': 164.0, 'luma_p5': 47.6, 'luma_p95': 222.2}
+pack-195 118 1 True True True True | class multi-subject and/or holed / None | masses [118] holes 0 | luma {'filled_min': 60.8, 'filled_max': 126.8, 'filled_mean': 76.9, 'background_min': 129.8, 'background_max': 214.5, 'background_mean': 197.6}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 162.0, 'luma_p5': 64.5, 'luma_p95': 211.4} | square look {'warm_percent': 0.0, 'luma_mean': 162.3, 'luma_p5': 62.6, 'luma_p95': 213.2}
+expect.json written to /private/var/folders/nj/j957smtj3jz0fn193bb2g_2c0000gn/T/opencode/accept-281/docs/playtest/evidence/issue-281/2026-11-03-accept/expect.json

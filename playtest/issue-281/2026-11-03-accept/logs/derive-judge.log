@@ -1,0 +1,8 @@
+pack-192 byte-identical
+{"row_clues":[[],[],[],[16],[16],[10,2],[10,2],[10,2],[6,3,2],[2,3,3,2],[16],[16],[],[2],[2],[2],[2],[2],[],[]],"col_clues":[[],[],[9],[9],[6,2],[9],[9],[9],[5,2],[9],[9],[9],[2,2],[2,2],[2,2],[2,2],[9,5],[9,5],[],[]],"filled":131,"in_band":true,"band":[100,180],"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"pixel":"game/assets/puzzle-pictures/pack-192-pixel.png","size":20,"verdict":"pass"}
+pack-193 byte-identical
+{"row_clues":[[],[],[],[16],[16],[16],[3,4,3],[3,4,3],[4,4,4],[16],[16],[],[2],[3],[3],[3],[3],[],[],[]],"col_clues":[[],[],[8],[8],[8],[3,3],[3,2],[3,2],[8],[8],[8],[8],[3,2],[3,2],[3,3],[8,5],[8,5],[8,4],[],[]],"filled":126,"in_band":true,"band":[100,180],"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"pixel":"game/assets/puzzle-pictures/pack-193-pixel.png","size":20,"verdict":"pass"}
+pack-194 byte-identical
+{"row_clues":[[],[],[],[13],[13],[13],[3,4],[3],[3,3],[4,3],[4,3],[4,2],[4,4],[14],[14],[14],[14],[],[],[]],"col_clues":[[],[],[],[8],[14],[14],[14],[3,4],[3,4],[3,4],[3,4],[3,4],[3,3,4],[4,9],[4,9],[4,5],[4,5],[],[],[]],"filled":139,"in_band":true,"band":[100,180],"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"pixel":"game/assets/puzzle-pictures/pack-194-pixel.png","size":20,"verdict":"pass"}
+pack-195 byte-identical
+{"row_clues":[[],[],[9],[11],[5,4],[5,4],[4,4],[4],[4],[4],[4],[4],[4],[4,4],[5,5],[12],[10],[8],[],[]],"col_clues":[[],[],[],[10],[12],[14],[16],[4,4],[3,3],[2,3],[2,3],[2,3],[3,4],[5,5],[5,4],[4,3],[2,2],[],[],[]],"filled":118,"in_band":true,"band":[100,180],"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"pixel":"game/assets/puzzle-pictures/pack-195-pixel.png","size":20,"verdict":"pass"}
