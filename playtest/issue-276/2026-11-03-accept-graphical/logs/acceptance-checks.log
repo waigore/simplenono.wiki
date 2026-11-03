@@ -1,0 +1,18 @@
+### generate_pack --check
+/tmp/opencode/accept-276/game/data/pack.json is current
+### asset_manifest --check
+Asset manifest: 0 error(s).
+### asset_catalog
+Asset catalog: 0 error(s).
+### spec_lint
+  WARNING: specs/view/glossary.md:12 [glossary] 'Diagram' is also defined in specs/technical/glossary.md; define it once and link
+Spec lint: 0 error(s), 1 warning(s) across 9 checks.
+### unit tests
+----------------------------------------------------------------------
+Ran 153 tests in 92.933s
+
+OK
+### pack.json slice rows vs PR head
+0
+### artifact diff vs PR head 5b260e8
+4
