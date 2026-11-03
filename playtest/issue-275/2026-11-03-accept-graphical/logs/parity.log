@@ -1,0 +1,21 @@
+### Parity: PR #453 merge (d688934) vs acceptance build (ef1c0b7)
+### Slice files only. Empty output below = byte-identical.
+
+--- git diff (16 picture files + 8 catalog entries + manifest + pack.json):
+ assets/manifest.json | 36 ++++++++++++++++++++++++++++++++++++
+ 1 file changed, 36 insertions(+)
+--- (end of diff)
+
+pack-170..pack-173 lines changed in game/data/pack.json (want 0): 0
+picture PNGs under game/assets/puzzle-pictures for this slice (want 8): 8
+import sidecars (want 8): 8
+
+--- catalog entries of record (id | state | version | review | kind_spec | recipe):
+71bd-99c3-6fde94b2ea89 approved 1 Pass agent 2026-11-03 AK-puzzle-pictures AK-puzzle-pictures.R1
+73c6-a967-248a100cb106 approved 1 Pass agent 2026-11-03 AK-puzzle-pictures AK-puzzle-pictures.R1
+7270-abc6-67b38fc14e86 approved 1 Pass agent 2026-11-03 AK-puzzle-pictures AK-puzzle-pictures.R1
+716d-bae3-6aad11389d3d approved 1 Pass agent 2026-11-03 AK-puzzle-pictures AK-puzzle-pictures.R1
+7288-9f32-650dc062c7bd approved 1 Pass agent 2026-11-03 AK-puzzle-pictures AK-puzzle-pictures.R1
+7348-8fb7-09dfd3558415 approved 1 Pass agent 2026-11-03 AK-puzzle-pictures AK-puzzle-pictures.R1
+7149-999e-babb7f234fcb approved 1 Pass agent 2026-11-03 AK-puzzle-pictures AK-puzzle-pictures.R1
+7014-b4c7-ba63b68014d5 approved 1 Pass agent 2026-11-03 AK-puzzle-pictures AK-puzzle-pictures.R1

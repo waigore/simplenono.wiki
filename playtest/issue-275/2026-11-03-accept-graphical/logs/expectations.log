@@ -1,0 +1,5 @@
+pack-170 56 1 True True True True | masses [56] holes 0 | pixel look {'warm_percent': 0.0, 'luma_mean': 171.9, 'luma_p5': 65.5, 'luma_p95': 214.6} | square look {'warm_percent': 0.0, 'luma_mean': 172.4, 'luma_p5': 58.4, 'luma_p95': 216.3}
+pack-171 72 1 True True True True | masses [36, 36] holes 0 | pixel look {'warm_percent': 0.0, 'luma_mean': 164.7, 'luma_p5': 72.9, 'luma_p95': 219.9} | square look {'warm_percent': 0.0, 'luma_mean': 165.0, 'luma_p5': 69.6, 'luma_p95': 221.9}
+pack-172 98 1 True True True True | masses [98] holes 0 | pixel look {'warm_percent': 0.0, 'luma_mean': 153.5, 'luma_p5': 51.1, 'luma_p95': 216.8} | square look {'warm_percent': 0.0, 'luma_mean': 153.8, 'luma_p5': 49.1, 'luma_p95': 219.7}
+pack-173 62 1 True True True True | masses [62] holes 0 | pixel look {'warm_percent': 0.0, 'luma_mean': 165.5, 'luma_p5': 75.6, 'luma_p95': 207.2} | square look {'warm_percent': 0.0, 'luma_mean': 165.4, 'luma_p5': 57.6, 'luma_p95': 208.9}
+expect.json written to /tmp/opencode/accept-275/docs/playtest/evidence/issue-275/2026-11-03-accept-graphical/expect.json
