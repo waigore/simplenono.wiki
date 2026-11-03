@@ -1,0 +1,13 @@
+== generate_pack --check ==
+/Users/waigore/Documents/GitHub/simplenono_all/1/.orc/worktrees/issue-workflow-accept-agent-1-20261103T151221382788Z/game/data/pack.json is current
+== asset_manifest --check ==
+Asset manifest: 0 error(s).
+== asset_catalog ==
+Asset catalog: 0 error(s).
+== spec_lint ==
+  WARNING: specs/view/glossary.md:12 [glossary] 'Diagram' is also defined in specs/technical/glossary.md; define it once and link
+Spec lint: 0 error(s), 1 warning(s) across 9 checks.
+== pytest ==
+..................................................................... [ 44%]
+......................................................................................             [100%]
+155 passed, 49 subtests passed in 26.62s

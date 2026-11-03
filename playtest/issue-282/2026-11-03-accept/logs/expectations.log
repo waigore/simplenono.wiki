@@ -1,0 +1,9 @@
+pack-196 112 1 True True True True | class multi-subject and/or holed / None | masses [92, 20] holes 0 | luma {'filled_min': 59.7, 'filled_max': 127.8, 'filled_mean': 79.0, 'background_min': 129.8, 'background_max': 208.4, 'background_mean': 195.8}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 163.1, 'luma_p5': 67.6, 'luma_p95': 205.4} | square look {'warm_percent': 0.0, 'luma_mean': 163.2, 'luma_p5': 65.5, 'luma_p95': 207.4}
+pack-197 139 1 True True True True | class single-subject / None | masses [139] holes 0 | luma {'filled_min': 53.4, 'filled_max': 127.8, 'filled_mean': 64.6, 'background_min': 128.8, 'background_max': 217.7, 'background_mean': 199.4}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 152.6, 'luma_p5': 57.3, 'luma_p95': 216.4} | square look {'warm_percent': 0.0, 'luma_mean': 152.8, 'luma_p5': 55.6, 'luma_p95': 216.7}
+pack-198 173 1 True True True True | class multi-subject and/or holed / None | masses [103, 70] holes 0 | luma {'filled_min': 53.0, 'filled_max': 127.2, 'filled_mean': 100.7, 'background_min': 129.1, 'background_max': 213.7, 'background_mean': 190.2}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 151.5, 'luma_p5': 83.8, 'luma_p95': 208.6} | square look {'warm_percent': 0.0, 'luma_mean': 152.2, 'luma_p5': 59.1, 'luma_p95': 212.7}
+pack-199 148 1 True True True True | class multi-subject and/or holed / None | masses [148] holes 30 | luma {'filled_min': 47.2, 'filled_max': 127.4, 'filled_mean': 67.6, 'background_min': 129.4, 'background_max': 224.4, 'background_mean': 204.5}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 153.8, 'luma_p5': 55.0, 'luma_p95': 218.4} | square look {'warm_percent': 0.0, 'luma_mean': 154.1, 'luma_p5': 50.2, 'luma_p95': 222.4}
+expect.json written to /Users/waigore/Documents/GitHub/simplenono_all/1/.orc/worktrees/issue-workflow-accept-agent-1-20261103T151221382788Z/docs/playtest/evidence/issue-282/2026-11-03-accept/expect.json
