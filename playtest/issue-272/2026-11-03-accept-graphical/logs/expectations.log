@@ -1,0 +1,5 @@
+pack-158 82 1 True True True True | masses [82] holes 8 | pixel look {'warm_percent': 0.0, 'luma_mean': 148.1, 'luma_p5': 57.8, 'luma_p95': 209.5} | square look {'warm_percent': 0.0, 'luma_mean': 148.7, 'luma_p5': 54.8, 'luma_p95': 212.5}
+pack-159 83 1 True True True True | masses [54, 29] holes 0 | pixel look {'warm_percent': 0.0, 'luma_mean': 163.1, 'luma_p5': 96.8, 'luma_p95': 209.0} | square look {'warm_percent': 0.0, 'luma_mean': 163.5, 'luma_p5': 59.3, 'luma_p95': 210.5}
+pack-160 57 1 True True True True | masses [57] holes 0 | pixel look {'warm_percent': 0.0, 'luma_mean': 173.7, 'luma_p5': 83.1, 'luma_p95': 214.3} | square look {'warm_percent': 0.01, 'luma_mean': 173.9, 'luma_p5': 59.1, 'luma_p95': 216.3}
+pack-161 75 1 True True True True | masses [75] holes 6 | pixel look {'warm_percent': 0.0, 'luma_mean': 155.2, 'luma_p5': 68.6, 'luma_p95': 204.7} | square look {'warm_percent': 0.0, 'luma_mean': 155.8, 'luma_p5': 64.3, 'luma_p95': 206.9}
+expect.json written to /home/waigore/simplenono/1/docs/playtest/evidence/issue-272/2026-11-03-accept-graphical/expect.json

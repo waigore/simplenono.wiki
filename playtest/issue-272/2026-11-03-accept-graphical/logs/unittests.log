@@ -1,0 +1,19 @@
+......................................CHEAPERINFERENCE_API_KEY is not set in this shell. Set it in the agent/Cursor env (or source the profile); do not put it in the repo.
+.................................error: /tmp/tmpc1fcjqmy/game/data/pack.json is not in the per-line format; run generate_pack.py once to migrate it
+.error: not in /tmp/tmp5fdkyam2/game/data/pack.json: pack-999
+.error: pixel-picture-id 01a17720-ca00-7255-80b3-eb4ab429fc0b has no approved pixel; nothing to derive
+.................wrote /tmp/tmpe85u09vp/game/data/pack.json (200 entries)
+wrote /tmp/tmpe85u09vp/game/data/pack.json (1 of 200 entries re-derived)
+/tmp/tmpe85u09vp/game/data/pack.json is current
+wrote /tmp/tmp5ko4qe1_/game/data/pack.json (2 of 200 entries re-derived)
+wrote /tmp/tmp_rhz19y7/game/data/pack.json (1 of 200 entries re-derived)
+wrote /tmp/tmpr0w8qaae/game/data/pack.json (1 of 200 entries re-derived)
+wrote /tmp/tmpr0w8qaae/game/data/pack.json (1 of 200 entries re-derived)
+{"puzzle": "pack-130", "attempt": 1, "transient_error": "Cheaper Inference HTTP 503: busy", "retry_in_seconds": 5.0}
+{"puzzle": "pack-130", "attempt": 1, "transient_error": "Cheaper Inference HTTP 503: busy", "retry_in_seconds": 5.0}
+.{"puzzle": "pack-130", "attempt": 1, "transient_error": "Cheaper Inference HTTP 503: busy", "retry_in_seconds": 5.0}
+..............................................................
+----------------------------------------------------------------------
+Ran 153 tests in 77.343s
+
+OK
