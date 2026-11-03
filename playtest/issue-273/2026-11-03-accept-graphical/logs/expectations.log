@@ -1,0 +1,5 @@
+pack-162 71 1 True True True True | masses [71] holes 4 | pixel look {'warm_percent': 0.0, 'luma_mean': 160.4, 'luma_p5': 61.4, 'luma_p95': 216.5} | square look {'warm_percent': 0.0, 'luma_mean': 160.8, 'luma_p5': 55.8, 'luma_p95': 219.5}
+pack-163 74 1 True True True True | masses [74] holes 0 | pixel look {'warm_percent': 0.0, 'luma_mean': 168.8, 'luma_p5': 85.2, 'luma_p95': 208.6} | square look {'warm_percent': 0.0, 'luma_mean': 168.7, 'luma_p5': 68.0, 'luma_p95': 210.9}
+pack-164 95 1 True True True True | masses [55, 40] holes 0 | pixel look {'warm_percent': 0.0, 'luma_mean': 141.3, 'luma_p5': 56.4, 'luma_p95': 212.0} | square look {'warm_percent': 0.0, 'luma_mean': 142.1, 'luma_p5': 52.6, 'luma_p95': 219.4}
+pack-165 74 1 True True True True | masses [44, 30] holes 0 | pixel look {'warm_percent': 0.0, 'luma_mean': 169.8, 'luma_p5': 95.5, 'luma_p95': 212.0} | square look {'warm_percent': 0.0, 'luma_mean': 169.9, 'luma_p5': 68.4, 'luma_p95': 216.0}
+expect.json written to /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261103T122827545398Z/docs/playtest/evidence/issue-273/2026-11-03-accept-graphical/expect.json
