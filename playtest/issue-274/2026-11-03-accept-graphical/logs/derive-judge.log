@@ -1,0 +1,11 @@
+=== derive and judge of record — build ec135ed
+--- pack-166
+{"square":"game/assets/puzzle-pictures/pack-166-generated.png","square_size":[1024,1024],"pixel":"/tmp/opencode/a274/pack-166.png","size":15,"steps":[{"operation":"flatten vignette","method":"outer frame set to the median colour of the outer ring","band_percent":5.0,"band_pixels":51,"ring_percent":1.0,"ring_pixels":10,"background_rgb":[203,207,214]},{"operation":"BOX downsample","resample":"box","to":"15x15","alpha":"composited over white"}],"filled":71,"in_band":true,"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"verdict":"pass"}
+cmp: byte-identical
+--- pack-167
+{"square":"game/assets/puzzle-pictures/pack-167-generated.png","square_size":[1024,1024],"pixel":"/tmp/opencode/a274/pack-167.png","size":15,"steps":[{"operation":"flatten vignette","method":"outer frame set to the median colour of the outer ring","band_percent":5.0,"band_pixels":51,"ring_percent":1.0,"ring_pixels":10,"background_rgb":[189,196,202]},{"operation":"BOX downsample","resample":"box","to":"15x15","alpha":"composited over white"}],"filled":57,"in_band":true,"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"verdict":"pass"}
+cmp: byte-identical
+--- pack-168
+{"square":"game/assets/puzzle-pictures/pack-168-generated.png","square_size":[1024,1024],"pixel":"/tmp/opencode/a274/pack-168.png","size":15,"steps":[{"operation":"flatten vignette","method":"outer frame set to the median colour of the outer ring","band_percent":5.0,"band_pixels":51,"ring_percent":1.0,"ring_pixels":10,"background_rgb":[194,200,209]},{"operation":"BOX downsample","resample":"box","to":"15x15","alpha":"composited over white"}],"filled":90,"in_band":true,"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"verdict":"pass"}
+cmp: byte-identical
+--- pack-169

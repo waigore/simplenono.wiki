@@ -1,0 +1,14 @@
+=== tree-identity check — slice artifacts changed between PR #448 head ac52f1a and ec135ed
+--- pack rows pack-166..169 changed between ac52f1a and ec135ed?
+0
+(empty diff stat and 0 above = this slice's eight picture pairs, eight catalog entries, and four pack rows are unchanged since PR #448)
+
+--- generate_pack --check
+/home/waigore/simplenono/1/game/data/pack.json is current
+--- asset_manifest --check
+Asset manifest: 0 error(s).
+--- asset_catalog
+Asset catalog: 0 error(s).
+--- spec_lint
+  WARNING: specs/view/glossary.md:12 [glossary] 'Diagram' is also defined in specs/technical/glossary.md; define it once and link
+Spec lint: 0 error(s), 1 warning(s) across 9 checks.
