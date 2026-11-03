@@ -1,0 +1,9 @@
+pack-188 154 1 True True True True | class multi-subject and/or holed / multi-subject and/or holed | masses [124, 30] holes 0 | luma {'filled_min': 42.7, 'filled_max': 127.5, 'filled_mean': 73.2, 'background_min': 128.4, 'background_max': 208.7, 'background_mean': 184.1}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 141.4, 'luma_p5': 49.5, 'luma_p95': 197.3} | square look {'warm_percent': 0.0, 'luma_mean': 141.4, 'luma_p5': 45.8, 'luma_p95': 211.1}
+pack-189 119 1 True True True True | class multi-subject and/or holed / multi-subject and/or holed | masses [94, 25] holes 0 | luma {'filled_min': 49.9, 'filled_max': 124.2, 'filled_mean': 77.6, 'background_min': 130.7, 'background_max': 224.3, 'background_mean': 203.4}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 166.0, 'luma_p5': 55.7, 'luma_p95': 221.4} | square look {'warm_percent': 0.0, 'luma_mean': 166.7, 'luma_p5': 51.6, 'luma_p95': 223.6}
+pack-190 111 1 True True True True | class single-subject / single-subject | masses [111] holes 0 | luma {'filled_min': 69.0, 'filled_max': 127.8, 'filled_mean': 84.5, 'background_min': 130.8, 'background_max': 211.4, 'background_mean': 201.6}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 169.1, 'luma_p5': 72.9, 'luma_p95': 210.2} | square look {'warm_percent': 0.0, 'luma_mean': 169.2, 'luma_p5': 70.2, 'luma_p95': 210.4}
+pack-191 138 1 True True True True | class multi-subject and/or holed / multi-subject and/or holed | masses [138] holes 40 | luma {'filled_min': 63.5, 'filled_max': 127.3, 'filled_mean': 86.7, 'background_min': 129.4, 'background_max': 221.1, 'background_mean': 201.9}
+   pixel look {'warm_percent': 0.0, 'luma_mean': 162.2, 'luma_p5': 69.3, 'luma_p95': 218.9} | square look {'warm_percent': 0.0, 'luma_mean': 162.7, 'luma_p5': 64.7, 'luma_p95': 220.1}
+expect.json written to /private/tmp/x280.json

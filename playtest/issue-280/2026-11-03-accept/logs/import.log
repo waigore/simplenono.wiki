@@ -1,0 +1,306 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registering global classes... (6 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | AudioFeedback[39m[0m
+[  14% ] [90m[1mupdate_scripts_classes[22m | DebugSeams[39m[0m
+[  28% ] [90m[1mupdate_scripts_classes[22m | Shell[39m[0m
+[  42% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  57% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  71% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Scanning actions... (112 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | pack-126-generated.png[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | pack-126-pixel.png[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | pack-127-generated.png[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | pack-127-pixel.png[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | pack-128-generated.png[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | pack-128-pixel.png[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | pack-129-generated.png[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | pack-129-pixel.png[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | pack-139-generated.png[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | pack-139-pixel.png[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | pack-140-generated.png[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | pack-140-pixel.png[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | pack-142-generated.png[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | pack-142-pixel.png[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | pack-143-generated.png[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | pack-143-pixel.png[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | pack-144-generated.png[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | pack-144-pixel.png[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | pack-145-generated.png[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | pack-145-pixel.png[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | pack-146-generated.png[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | pack-146-pixel.png[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | pack-147-generated.png[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | pack-147-pixel.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | pack-148-generated.png[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | pack-148-pixel.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | pack-149-generated.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | pack-149-pixel.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | pack-150-generated.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | pack-150-pixel.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | pack-151-generated.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | pack-151-pixel.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | pack-152-generated.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | pack-152-pixel.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | pack-153-generated.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | pack-153-pixel.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | pack-154-generated.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | pack-154-pixel.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | pack-155-generated.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | pack-155-pixel.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | pack-156-generated.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | pack-156-pixel.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | pack-157-generated.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | pack-157-pixel.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | pack-158-generated.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | pack-158-pixel.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | pack-159-generated.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | pack-159-pixel.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | pack-160-generated.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | pack-160-pixel.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | pack-161-generated.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | pack-161-pixel.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | pack-162-generated.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | pack-162-pixel.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | pack-163-generated.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | pack-163-pixel.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | pack-164-generated.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | pack-164-pixel.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | pack-165-generated.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | pack-165-pixel.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | pack-166-generated.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | pack-166-pixel.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | pack-167-generated.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | pack-167-pixel.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | pack-168-generated.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | pack-168-pixel.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | pack-169-generated.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | pack-169-pixel.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | pack-170-generated.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | pack-170-pixel.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | pack-171-generated.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | pack-171-pixel.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | pack-172-generated.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | pack-172-pixel.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | pack-173-generated.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | pack-173-pixel.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | pack-174-generated.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | pack-174-pixel.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | pack-175-generated.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | pack-175-pixel.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | pack-176-generated.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | pack-176-pixel.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | pack-177-generated.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | pack-177-pixel.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | pack-178-generated.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | pack-178-pixel.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | pack-179-generated.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | pack-179-pixel.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | pack-180-generated.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | pack-180-pixel.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | pack-181-generated.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | pack-181-pixel.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | pack-182-generated.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | pack-182-pixel.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | pack-183-generated.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | pack-183-pixel.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | pack-184-generated.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | pack-184-pixel.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | pack-185-generated.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | pack-185-pixel.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | pack-186-generated.png[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | pack-186-pixel.png[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | pack-187-generated.png[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | pack-187-pixel.png[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | pack-188-generated.png[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | pack-188-pixel.png[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | pack-189-generated.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | pack-189-pixel.png[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | pack-190-generated.png[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | pack-190-pixel.png[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | pack-191-generated.png[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | pack-191-pixel.png[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (76 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   1% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   2% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   6% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   7% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   9% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  11% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  12% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  14% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  15% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  18% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  19% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  22% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  23% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  24% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  27% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  28% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  32% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  33% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  35% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  38% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  44% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  46% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  48% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  49% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  51% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  53% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  55% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  59% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  61% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  63% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  66% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  67% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  71% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  74% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  77% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  79% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  81% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  83% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  85% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  87% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  88% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  93% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  94% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  96% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  97% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing pre-reimport operations...[39m[0m
+[   0% ] [90m[1mreimport[22m | pack-182-generated.png[39m[0m
+[   1% ] [90m[1mreimport[22m | pack-181-pixel.png[39m[0m
+[   2% ] [90m[1mreimport[22m | pack-181-generated.png[39m[0m
+[   3% ] [90m[1mreimport[22m | pack-180-pixel.png[39m[0m
+[   5% ] [90m[1mreimport[22m | pack-180-generated.png[39m[0m
+[   6% ] [90m[1mreimport[22m | pack-179-pixel.png[39m[0m
+[   7% ] [90m[1mreimport[22m | pack-179-generated.png[39m[0m
+[   9% ] [90m[1mreimport[22m | pack-178-pixel.png[39m[0m
+[  10% ] [90m[1mreimport[22m | pack-178-generated.png[39m[0m
+[  11% ] [90m[1mreimport[22m | pack-177-pixel.png[39m[0m
+[  12% ] [90m[1mreimport[22m | pack-177-generated.png[39m[0m
+[  14% ] [90m[1mreimport[22m | pack-176-pixel.png[39m[0m
+[  15% ] [90m[1mreimport[22m | pack-176-generated.png[39m[0m
+[  16% ] [90m[1mreimport[22m | pack-175-pixel.png[39m[0m
+[  18% ] [90m[1mreimport[22m | pack-175-generated.png[39m[0m
+[  19% ] [90m[1mreimport[22m | pack-174-pixel.png[39m[0m
+[  20% ] [90m[1mreimport[22m | pack-174-generated.png[39m[0m
+[  22% ] [90m[1mreimport[22m | pack-173-pixel.png[39m[0m
+[  23% ] [90m[1mreimport[22m | pack-173-generated.png[39m[0m
+[  24% ] [90m[1mreimport[22m | pack-191-pixel.png[39m[0m
+[  25% ] [90m[1mreimport[22m | pack-191-generated.png[39m[0m
+[  27% ] [90m[1mreimport[22m | pack-190-pixel.png[39m[0m
+[  28% ] [90m[1mreimport[22m | pack-190-generated.png[39m[0m
+[  29% ] [90m[1mreimport[22m | pack-189-pixel.png[39m[0m
+[  31% ] [90m[1mreimport[22m | pack-189-generated.png[39m[0m
+[  32% ] [90m[1mreimport[22m | pack-188-pixel.png[39m[0m
+[  33% ] [90m[1mreimport[22m | pack-188-generated.png[39m[0m
+[  35% ] [90m[1mreimport[22m | pack-187-pixel.png[39m[0m
+[  36% ] [90m[1mreimport[22m | pack-187-generated.png[39m[0m
+[  37% ] [90m[1mreimport[22m | pack-186-pixel.png[39m[0m
+[  38% ] [90m[1mreimport[22m | pack-186-generated.png[39m[0m
+[  40% ] [90m[1mreimport[22m | pack-185-pixel.png[39m[0m
+[  41% ] [90m[1mreimport[22m | pack-185-generated.png[39m[0m
+[  42% ] [90m[1mreimport[22m | pack-184-pixel.png[39m[0m
+[  44% ] [90m[1mreimport[22m | pack-184-generated.png[39m[0m
+[  45% ] [90m[1mreimport[22m | pack-183-pixel.png[39m[0m
+[  46% ] [90m[1mreimport[22m | pack-183-generated.png[39m[0m
+[  48% ] [90m[1mreimport[22m | pack-182-pixel.png[39m[0m
+[  49% ] [90m[1mreimport[22m | pack-163-generated.png[39m[0m
+[  50% ] [90m[1mreimport[22m | pack-162-pixel.png[39m[0m
+[  51% ] [90m[1mreimport[22m | pack-162-generated.png[39m[0m
+[  53% ] [90m[1mreimport[22m | pack-149-pixel.png[39m[0m
+[  54% ] [90m[1mreimport[22m | pack-149-generated.png[39m[0m
+[  55% ] [90m[1mreimport[22m | pack-148-pixel.png[39m[0m
+[  57% ] [90m[1mreimport[22m | pack-148-generated.png[39m[0m
+[  58% ] [90m[1mreimport[22m | pack-147-pixel.png[39m[0m
+[  59% ] [90m[1mreimport[22m | pack-147-generated.png[39m[0m
+[  61% ] [90m[1mreimport[22m | pack-146-pixel.png[39m[0m
+[  62% ] [90m[1mreimport[22m | pack-146-generated.png[39m[0m
+[  63% ] [90m[1mreimport[22m | pack-145-pixel.png[39m[0m
+[  64% ] [90m[1mreimport[22m | pack-145-generated.png[39m[0m
+[  66% ] [90m[1mreimport[22m | pack-144-pixel.png[39m[0m
+[  67% ] [90m[1mreimport[22m | pack-144-generated.png[39m[0m
+[  68% ] [90m[1mreimport[22m | pack-140-pixel.png[39m[0m
+[  70% ] [90m[1mreimport[22m | pack-140-generated.png[39m[0m
+[  71% ] [90m[1mreimport[22m | pack-139-pixel.png[39m[0m
+[  72% ] [90m[1mreimport[22m | pack-139-generated.png[39m[0m
+[  74% ] [90m[1mreimport[22m | pack-172-pixel.png[39m[0m
+[  75% ] [90m[1mreimport[22m | pack-172-generated.png[39m[0m
+[  76% ] [90m[1mreimport[22m | pack-171-pixel.png[39m[0m
+[  77% ] [90m[1mreimport[22m | pack-171-generated.png[39m[0m
+[  79% ] [90m[1mreimport[22m | pack-170-pixel.png[39m[0m
+[  80% ] [90m[1mreimport[22m | pack-170-generated.png[39m[0m
+[  81% ] [90m[1mreimport[22m | pack-169-pixel.png[39m[0m
+[  83% ] [90m[1mreimport[22m | pack-169-generated.png[39m[0m
+[  84% ] [90m[1mreimport[22m | pack-168-pixel.png[39m[0m
+[  85% ] [90m[1mreimport[22m | pack-168-generated.png[39m[0m
+[  87% ] [90m[1mreimport[22m | pack-167-pixel.png[39m[0m
+[  88% ] [90m[1mreimport[22m | pack-167-generated.png[39m[0m
+[  89% ] [90m[1mreimport[22m | pack-166-pixel.png[39m[0m
+[  90% ] [90m[1mreimport[22m | pack-166-generated.png[39m[0m
+[  92% ] [90m[1mreimport[22m | pack-165-pixel.png[39m[0m
+[  93% ] [90m[1mreimport[22m | pack-165-generated.png[39m[0m
+[  94% ] [90m[1mreimport[22m | pack-164-pixel.png[39m[0m
+[  96% ] [90m[1mreimport[22m | pack-164-generated.png[39m[0m
+[  97% ] [90m[1mreimport[22m | pack-163-pixel.png[39m[0m
+[  98% ] [90m[1mreimport[22m | Finalizing Asset Import...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (76 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing post-reimport operations...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[  33% ] [90m[1mloading_editor_layout[22m | Reopening scenes...[39m[0m
+[  50% ] [90m[1mloading_editor_layout[22m | Loading central editor layout...[39m[0m
+[  66% ] [90m[1mloading_editor_layout[22m | Loading plugin window layout...[39m[0m
+[  83% ] [90m[1mloading_editor_layout[22m | Editor layout ready.[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m
+cannot connect to daemon at tcp:5037: Connection refused
