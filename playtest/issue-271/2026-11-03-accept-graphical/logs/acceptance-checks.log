@@ -1,0 +1,21 @@
+# issue #271 acceptance — repo checks at main@b3f8e82
+$ python3 .github/scripts/generate_pack.py --check
+/tmp/opencode/accept271/wt/game/data/pack.json is current
+exit 0
+
+$ python3 .github/scripts/asset_manifest.py --check
+Asset manifest: 0 error(s).
+exit 0
+
+$ python3 .github/scripts/asset_catalog.py
+Asset catalog: 0 error(s).
+exit 0
+
+$ python3 .github/scripts/spec_lint.py
+  WARNING: specs/view/glossary.md:12 [glossary] 'Diagram' is also defined in specs/technical/glossary.md; define it once and link
+Spec lint: 0 error(s), 1 warning(s) across 9 checks.
+exit 0
+
+$ git diff --stat 8c2a6db -- game/data/pack.json (slice rows)
+ game/data/pack.json | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)

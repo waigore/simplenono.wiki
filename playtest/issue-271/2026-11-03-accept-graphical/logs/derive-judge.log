@@ -1,0 +1,29 @@
+# issue #271 acceptance — build main@b3f8e82 (PR #414 squash: 8c2a6db)
+$ git diff --name-only 8c2a6db b3f8e82 -- <the slices 16 picture files + 8 catalog entries>
+(no output above = the slice is byte-identical at b3f8e82)
+
+## derive and judge from the committed squares
+$ puzzle_derive.py derive --square game/assets/puzzle-pictures/pack-154-generated.png --pixel /tmp/pack-154-pixel.png --size 15
+{"square":"game/assets/puzzle-pictures/pack-154-generated.png","square_size":[1024,1024],"pixel":"/tmp/pack-154-pixel.png","size":15,"steps":[{"operation":"flatten vignette","method":"outer frame set to the median colour of the outer ring","band_percent":5.0,"band_pixels":51,"ring_percent":1.0,"ring_pixels":10,"background_rgb":[199,204,208]},{"operation":"BOX downsample","resample":"box","to":"15x15","alpha":"composited over white"}],"filled":81,"in_band":true,"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"verdict":"pass"}
+cmp pack-154: byte-identical, 0 differing cells
+$ puzzle_derive.py judge --pixel game/assets/puzzle-pictures/pack-154-pixel.png --size 15
+{"row_clues":[[],[],[],[4,5],[4,5],[4,5],[4,5],[4,5],[4,5],[4,5],[4,5],[4,5],[],[],[]],"col_clues":[[],[],[9],[9],[9],[9],[],[],[9],[9],[9],[9],[9],[],[]],"filled":81,"in_band":true,"band":[56,101],"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"pixel":"game/assets/puzzle-pictures/pack-154-pixel.png","size":15,"verdict":"pass"}
+
+$ puzzle_derive.py derive --square game/assets/puzzle-pictures/pack-155-generated.png --pixel /tmp/pack-155-pixel.png --size 15
+{"square":"game/assets/puzzle-pictures/pack-155-generated.png","square_size":[1024,1024],"pixel":"/tmp/pack-155-pixel.png","size":15,"steps":[{"operation":"flatten vignette","method":"outer frame set to the median colour of the outer ring","band_percent":5.0,"band_pixels":51,"ring_percent":1.0,"ring_pixels":10,"background_rgb":[189,193,196]},{"operation":"BOX downsample","resample":"box","to":"15x15","alpha":"composited over white"}],"filled":56,"in_band":true,"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"verdict":"pass"}
+cmp pack-155: byte-identical, 0 differing cells
+$ puzzle_derive.py judge --pixel game/assets/puzzle-pictures/pack-155-pixel.png --size 15
+{"row_clues":[[],[],[11],[1,2],[1,1],[1,2],[12],[],[5],[5],[5],[5],[5],[],[]],"col_clues":[[],[],[5],[1,1],[1,1],[1,1],[1,1],[1,1],[1,1,5],[1,1,5],[1,1,5],[1,1,5],[5,5],[1,2],[]],"filled":56,"in_band":true,"band":[56,101],"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"pixel":"game/assets/puzzle-pictures/pack-155-pixel.png","size":15,"verdict":"pass"}
+
+$ puzzle_derive.py derive --square game/assets/puzzle-pictures/pack-156-generated.png --pixel /tmp/pack-156-pixel.png --size 15
+{"square":"game/assets/puzzle-pictures/pack-156-generated.png","square_size":[1024,1024],"pixel":"/tmp/pack-156-pixel.png","size":15,"steps":[{"operation":"flatten vignette","method":"outer frame set to the median colour of the outer ring","band_percent":5.0,"band_pixels":51,"ring_percent":1.0,"ring_pixels":10,"background_rgb":[212,215,220]},{"operation":"BOX downsample","resample":"box","to":"15x15","alpha":"composited over white"}],"filled":65,"in_band":true,"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"verdict":"pass"}
+cmp pack-156: byte-identical, 0 differing cells
+$ puzzle_derive.py judge --pixel game/assets/puzzle-pictures/pack-156-pixel.png --size 15
+{"row_clues":[[],[],[],[],[4],[5,5],[5,7],[5,7],[5,7],[5,6],[4],[],[],[],[]],"col_clues":[[],[5],[7],[7],[7],[7],[],[4],[5],[5],[5],[5],[5],[3],[]],"filled":65,"in_band":true,"band":[56,101],"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"pixel":"game/assets/puzzle-pictures/pack-156-pixel.png","size":15,"verdict":"pass"}
+
+$ puzzle_derive.py derive --square game/assets/puzzle-pictures/pack-157-generated.png --pixel /tmp/pack-157-pixel.png --size 15
+{"square":"game/assets/puzzle-pictures/pack-157-generated.png","square_size":[1024,1024],"pixel":"/tmp/pack-157-pixel.png","size":15,"steps":[{"operation":"flatten vignette","method":"outer frame set to the median colour of the outer ring","band_percent":5.0,"band_pixels":51,"ring_percent":1.0,"ring_pixels":10,"background_rgb":[189,195,200]},{"operation":"BOX downsample","resample":"box","to":"15x15","alpha":"composited over white"}],"filled":76,"in_band":true,"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"verdict":"pass"}
+cmp pack-157: byte-identical, 0 differing cells
+$ puzzle_derive.py judge --pixel game/assets/puzzle-pictures/pack-157-pixel.png --size 15
+{"row_clues":[[],[],[11],[11],[3,3],[2,2],[2,2],[2,2],[2,2],[2,2],[3,3],[11],[11],[],[]],"col_clues":[[],[],[11],[11],[3,3],[2,2],[2,2],[2,2],[2,2],[2,2],[3,3],[11],[11],[],[]],"filled":76,"in_band":true,"band":[56,101],"unique":true,"solutions":1,"logic_solved":true,"matches_pixel":true,"pixel":"game/assets/puzzle-pictures/pack-157-pixel.png","size":15,"verdict":"pass"}
+

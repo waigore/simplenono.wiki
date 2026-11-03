@@ -1,0 +1,6 @@
+$ python3 -m unittest discover -s .github/scripts/tests
+Ran 153 tests in 74.977s
+
+OK
+$ godot --version
+4.7.2.stable.official.ed1daf0bf
