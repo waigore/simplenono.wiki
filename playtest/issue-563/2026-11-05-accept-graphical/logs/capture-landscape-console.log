@@ -1,0 +1,42 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M5 (Apple9)
+ERROR: Can't create shader cache folder, no shader caching will happen: user://
+   at: RendererCompositorRD (servers/rendering/renderer_rd/renderer_compositor_rd.cpp:345)
+
+SEV level=info event=session-start time=1793820179.811 session=issue-563-accept-landscape build=4.7.2-stable (official) story=- message=
+capture: shot 01-landscape-gallery -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/01-landscape-gallery.png (error 0)
+capture: PASS P1 pack-000 scrolls fully into R2 view before the tap (landscape, scroll=81 rect=_[P: (32.0, 64.0), S: (178.0, 285.0)])
+TEL event=open time=1793820180.034 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+capture: PASS P1 the shell lands on the puzzle view for pack-000 (10x10)
+capture: PASS P3/F3 R2 builds no scroll or pan container on the puzzle screen (10x10, landscape)
+capture: PASS P3/F3 the whole R2 board sits in one framing (10x10, landscape) rect=[P: (16.0, 64.0), S: (812.0, 262.0)]
+TEL event=ready time=1793820180.533 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+TEL event=commit time=1793820180.533 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+capture: shot 02-landscape-puzzle-10x10 -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/02-landscape-puzzle-10x10.png (error 0)
+TEL event=leave time=1793820180.553 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+TEL event=commit time=1793820180.553 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+capture: PASS S1 leaving pack-000 returns to the gallery (10x10)
+capture: PASS P1 pack-010 scrolls fully into R2 view before the tap (landscape, scroll=691 rect=_[P: (428.0, 64.0), S: (178.0, 285.0)])
+TEL event=open time=1793820180.679 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+capture: PASS P1 the shell lands on the puzzle view for pack-010 (15x15)
+capture: PASS P3/F3 R2 builds no scroll or pan container on the puzzle screen (15x15, landscape)
+capture: PASS P3/F3 the whole R2 board sits in one framing (15x15, landscape) rect=[P: (16.0, 64.0), S: (812.0, 262.0)]
+TEL event=ready time=1793820181.170 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+TEL event=commit time=1793820181.170 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+capture: shot 02-landscape-puzzle-15x15 -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/02-landscape-puzzle-15x15.png (error 0)
+TEL event=leave time=1793820181.190 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+TEL event=commit time=1793820181.190 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+capture: PASS S1 leaving pack-010 returns to the gallery (15x15)
+capture: PASS P1 pack-180 scrolls fully into R2 view before the tap (landscape, scroll=13806 rect=_[P: (32.0, 64.0), S: (178.0, 285.0)])
+TEL event=open time=1793820181.319 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+capture: PASS P1 the shell lands on the puzzle view for pack-180 (20x20)
+capture: PASS P3/F3 R2 builds no scroll or pan container on the puzzle screen (20x20, landscape)
+capture: PASS P3/F3 the whole R2 board sits in one framing (20x20, landscape) rect=[P: (16.0, 64.0), S: (812.0, 262.0)]
+TEL event=ready time=1793820181.811 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+capture: shot 02-landscape-puzzle-20x20 -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/02-landscape-puzzle-20x20.png (error 0)
+TEL event=leave time=1793820181.828 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+TEL event=commit time=1793820181.828 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape outcome=pass
+capture: PASS S1 leaving pack-180 returns to the gallery (20x20)
+capture: state dump /var/folders/nj/j957smtj3jz0fn193bb2g_2c0000gn/T/accept563-landscape-dump/logs/state-attempt.json
+capture: RESULT pass
+SEV level=info event=session-end time=1793820181.893 session=issue-563-accept-landscape build=4.7.2-stable (official) story=landscape message=

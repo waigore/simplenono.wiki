@@ -1,0 +1,373 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M5 (Apple9)
+ERROR: Can't create shader cache folder, no shader caching will happen: user://
+   at: RendererCompositorRD (servers/rendering/renderer_rd/renderer_compositor_rd.cpp:345)
+
+SEV level=info event=session-start time=1793820141.912 session=issue-563-accept build=4.7.2-stable (official) story=- message=
+capture: shot 01-portrait-gallery -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/01-portrait-gallery.png (error 0)
+TEL event=open time=1793820142.086 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P1 the shell lands on the puzzle view for pack-000 (10x10)
+capture: PASS P3/F3 R2 builds no scroll or pan container on the puzzle screen (10x10, portrait)
+capture: PASS P3/F3 the whole R2 board sits in one framing (10x10, portrait) rect=[P: (16.0, 67.0), S: (358.0, 710.0)]
+TEL event=ready time=1793820142.593 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820142.593 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 02-portrait-puzzle-10x10 -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/02-portrait-puzzle-10x10.png (error 0)
+TEL event=leave time=1793820142.614 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820142.614 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS S1 leaving pack-000 returns to the gallery (10x10)
+capture: PASS P1 pack-010 scrolls fully into R2 view before the tap (portrait, scroll=1668 rect=_[P: (20.0, 64.0), S: (166.0, 303.0)])
+TEL event=open time=1793820142.741 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P1 the shell lands on the puzzle view for pack-010 (15x15)
+capture: PASS P3/F3 R2 builds no scroll or pan container on the puzzle screen (15x15, portrait)
+capture: PASS P3/F3 the whole R2 board sits in one framing (15x15, portrait) rect=[P: (16.0, 67.0), S: (358.0, 710.0)]
+TEL event=ready time=1793820143.241 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820143.241 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 02-portrait-puzzle-15x15 -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/02-portrait-puzzle-15x15.png (error 0)
+TEL event=leave time=1793820143.266 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820143.266 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS S1 leaving pack-010 returns to the gallery (15x15)
+capture: PASS P1 pack-180 scrolls fully into R2 view before the tap (portrait, scroll=28273 rect=_[P: (20.0, 64.0), S: (166.0, 303.0)])
+TEL event=open time=1793820143.394 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P1 the shell lands on the puzzle view for pack-180 (20x20)
+capture: PASS P3/F3 R2 builds no scroll or pan container on the puzzle screen (20x20, portrait)
+capture: PASS P3/F3 the whole R2 board sits in one framing (20x20, portrait) rect=[P: (16.0, 67.0), S: (358.0, 710.0)]
+TEL event=ready time=1793820143.887 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 02-portrait-puzzle-20x20 -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/02-portrait-puzzle-20x20.png (error 0)
+TEL event=leave time=1793820143.906 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820143.906 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS S1 leaving pack-180 returns to the gallery (20x20)
+TEL event=open time=1793820143.986 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=ready time=1793820144.478 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.487 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.488 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.496 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.497 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P2 two sample crosses placed on non-solution cells (pack-180)
+capture: shot 03-portrait-crosses -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/03-portrait-crosses.png (error 0)
+TEL event=mark time=1793820144.519 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.519 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.526 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.526 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.534 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.534 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.542 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.543 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.551 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.552 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.559 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.559 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.568 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.568 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.576 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.577 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820144.590 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.590 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.597 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.598 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.606 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.606 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.615 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.615 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.622 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.623 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.631 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.631 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.640 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.640 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.648 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.649 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820144.661 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.662 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.669 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.669 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.677 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.678 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.686 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.687 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.694 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.694 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.703 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.703 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.711 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.712 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.720 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.720 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820144.733 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.733 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.740 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.741 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.749 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.749 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.757 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.758 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.766 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.766 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.774 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.775 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.783 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.783 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.790 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.791 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820144.805 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.805 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.812 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.813 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.821 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.821 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.829 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.830 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.838 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.839 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.845 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.846 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.854 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.854 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.862 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.863 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820144.876 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.876 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.883 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.884 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.892 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.892 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.900 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.901 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.909 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.909 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.919 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.920 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.927 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.927 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.935 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.936 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820144.949 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.950 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.957 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.957 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.965 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.966 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.974 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.975 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.982 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.982 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820144.991 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820144.991 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.000 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.000 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.007 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.008 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.022 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.022 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.029 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.030 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.041 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.042 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.049 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.050 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.058 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.058 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.067 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.067 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.074 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.075 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.083 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.084 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.097 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.097 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.104 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.105 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.113 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.114 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.122 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.123 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.130 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.130 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.139 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.139 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.147 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.147 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.156 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.156 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.169 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.169 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.177 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.177 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.186 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.186 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.193 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.194 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.202 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.203 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.210 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.211 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.219 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.220 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.227 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.227 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.241 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.242 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.249 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.250 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.258 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.259 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.266 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.267 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.275 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.276 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.283 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.284 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.292 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.293 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.300 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.301 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.314 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.315 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.322 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.323 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.332 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.332 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.339 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.340 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.348 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.349 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.356 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.357 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.365 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.366 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.374 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.375 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.387 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.388 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.395 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.396 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.404 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.405 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.412 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.413 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.421 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.422 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.429 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.430 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.438 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.439 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.446 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.447 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.461 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.461 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.468 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.469 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.478 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.478 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.485 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.486 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.494 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.495 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.502 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.503 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.511 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.512 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.519 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.520 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.534 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.534 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.542 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.542 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.551 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.551 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.559 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.559 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.568 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.569 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.576 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.576 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.585 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.586 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.593 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.594 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.608 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.608 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.615 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.616 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.624 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.625 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.632 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.633 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.642 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.642 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.649 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.650 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.659 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.659 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.667 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.667 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.681 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.682 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.689 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.690 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.699 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.699 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.706 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.707 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.715 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.716 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.723 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.724 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.732 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.733 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.740 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.741 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.755 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.756 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.763 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.763 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.772 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.773 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.780 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.780 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.789 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.789 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.797 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.797 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.806 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.806 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.814 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.814 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: shot 021-portrait-filling -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/021-portrait-filling.png (error 0)
+TEL event=mark time=1793820145.829 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.829 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.837 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.838 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.847 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793820145.847 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P1 crosses on other cells do not solve or block the board with one fill left (pack-180)
+TEL event=solved time=1793820145.867 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=mark time=1793820145.869 session=issue-563-accept build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P1 filling solution_fills solves pack-180 and the app leaves for UI-result
+capture: shot 04-portrait-result-stage-S2 -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/04-portrait-result-stage-S2.png (error 0)
+capture: shot 04-portrait-result-stage-S3 -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/04-portrait-result-stage-S3.png (error 0)
+capture: PASS S5 the morph reaches its Default stage and C1 Back is available
+capture: shot 04-portrait-result-stage-S1 -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/04-portrait-result-stage-S1.png (error 0)
+capture: info morph stages seen S2, S3, S1
+capture: PASS P2/F2 C1 Back from result returns to the gallery
+capture: PASS P2/F2 the solved puzzle's tile reads Done (status 'Done')
+capture: shot 05-portrait-gallery-after -> /Users/waigore/Documents/GitHub/simplenono-accept563/docs/playtest/evidence/issue-563/2026-11-05-accept-graphical/screenshots/05-portrait-gallery-after.png (error 0)
+capture: state dump /var/folders/nj/j957smtj3jz0fn193bb2g_2c0000gn/T/accept563-portrait-dump/logs/state-pack-180.json
+capture: RESULT pass
+SEV level=info event=session-end time=1793820146.649 session=issue-563-accept build=4.7.2-stable (official) story=portrait message=
