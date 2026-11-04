@@ -37,7 +37,7 @@ accepts nothing, and it must not be counted as acceptance evidence for another i
 
 Capture: **42 checks `capture: PASS`, 0 `capture: FAIL`**, final line
 `capture: RESULT pass (4 shots, 42 checks, 0 failed)`, exit 0 —
-[`logs/capture.log`](logs/capture.log) (the same file is the in-repo run folder's `capture.log`).
+[`logs/capture.log`](logs/capture.log) on this page (kept out of the in-repo run folder per `specs/playtest/evidence.md`).
 
 ## Observations filed or carried by this baseline
 
