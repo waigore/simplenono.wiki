@@ -1,0 +1,570 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M5 (Apple9)
+
+SEV level=info event=session-start time=1793814053.610 session=issue-574-verify build=4.7.2-stable (official) story=- message=
+capture: shot 01-portrait-first -> /Users/waigore/Documents/GitHub/simplenono-pr580/docs/playtest/evidence/issue-574/2026-11-05-verify/screenshots/01-portrait-first.png (error 0)
+capture: viewport 360x640
+capture: info 360x640 columns=2 page_margin=18.5 grid_gap=10.00 tile_padding=8 widest=153.0 aspect=1.000 breakpoint=546.0
+capture: PASS P2 columns follow the mockup's share (2 at 360x640)
+capture: PASS P4 thumbnail is a square
+capture: PASS P1 Margin starts inside the window (360x640)
+capture: PASS P1 Margin ends inside the window (360x640)
+capture: PASS P1 Margin starts inside the window vertically (360x640)
+capture: PASS P1 Margin ends inside the window vertically (360x640)
+capture: PASS P1 Greeting starts inside the window (360x640)
+capture: PASS P1 Greeting ends inside the window (360x640)
+capture: PASS P1 Greeting starts inside the window vertically (360x640)
+capture: PASS P1 Greeting ends inside the window vertically (360x640)
+capture: PASS P1 Title starts inside the window (360x640)
+capture: PASS P1 Title ends inside the window (360x640)
+capture: PASS P1 Title starts inside the window vertically (360x640)
+capture: PASS P1 Title ends inside the window vertically (360x640)
+capture: PASS P1 Settings starts inside the window (360x640)
+capture: PASS P1 Settings ends inside the window (360x640)
+capture: PASS P1 Settings starts inside the window vertically (360x640)
+capture: PASS P1 Settings ends inside the window vertically (360x640)
+capture: PASS P1 Grid starts inside the window (360x640)
+capture: PASS P1 Grid ends inside the window (360x640)
+capture: PASS P1 Grid starts inside the window vertically (360x640)
+capture: info 360x640 Grid spans the scroll region: y 147.0 to 24737.0 (scrolled content is allowed to exceed the frame)
+capture: PASS P1 tile-0 starts inside the window (360x640)
+capture: PASS P1 tile-0 ends inside the window (360x640)
+capture: PASS P1 tile-0 starts inside the window vertically (360x640)
+capture: info 360x640 tile-0 spans the scroll region: y 147.0 to 383.0 (scrolled content is allowed to exceed the frame)
+capture: PASS P1 tile-1 starts inside the window (360x640)
+capture: PASS P1 tile-1 ends inside the window (360x640)
+capture: PASS P1 tile-1 starts inside the window vertically (360x640)
+capture: info 360x640 tile-1 spans the scroll region: y 147.0 to 383.0 (scrolled content is allowed to exceed the frame)
+capture: PASS P1 tile-2 starts inside the window (360x640)
+capture: PASS P1 tile-2 ends inside the window (360x640)
+capture: PASS P1 tile-2 starts inside the window vertically (360x640)
+capture: info 360x640 tile-2 spans the scroll region: y 393.0 to 629.0 (scrolled content is allowed to exceed the frame)
+capture: PASS P1 tile-3 starts inside the window (360x640)
+capture: PASS P1 tile-3 ends inside the window (360x640)
+capture: PASS P1 tile-3 starts inside the window vertically (360x640)
+capture: info 360x640 tile-3 spans the scroll region: y 393.0 to 629.0 (scrolled content is allowed to exceed the frame)
+capture: info 360x640 row 0 card rects: [pack-000] P: (18.0, 147.0) S: (153.0, 236.0) | [pack-001] P: (181.0, 147.0) S: (153.0, 236.0)
+capture: PASS P1/F1 the page margin is visible at 360x640
+capture: PASS P1/F1 the last row 0 column stays left of the page margin
+capture: info 360x640 strip checks on pack-001 (tap), tap point ((205.0, 379.0))
+capture: PASS P6/F6 a fresh tile draws no reset strip
+capture: PASS P6/F6 C1 covers the whole card: no blank reserved strip
+capture: PASS P6 the strip band sits above the host's window-edge dead band at 360x640 (379.0 <= 606.0)
+TEL event=open time=1793814053.763 session=issue-574-verify build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P6/F6 a metadata-strip tap reaches this tile's C1
+TEL event=leave time=1793814053.777 session=issue-574-verify build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793814053.777 session=issue-574-verify build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P6/F6 the strip-drag press is inside R2's scroll region and above the host dead band (379.0 in [153.0, 606.0])
+capture: PASS P6/F6 a metadata-strip drag scrolls R2
+capture: PASS P5/F5 a strip drag opens no puzzle
+capture: PASS P3 fully visible card row to judge labels on at 360x640 (scroll 0, content top 147)
+capture: PASS P3/F3 '10×10 · #000' stays inside its card (360x640)
+capture: PASS P3/F3 'Not started' stays inside its card (360x640)
+capture: info 360x640 thumb=[x 18.0 w 153.0] card=[x 18.0 w 153.0] pad=8
+capture: PASS P4/F4 thumbnail is a square over the card's full width (mockup .open is full-bleed; only .meta takes the padding)
+capture: PASS P3/F3 '10×10 · #001' stays inside its card (360x640)
+capture: PASS P3/F3 'Not started' stays inside its card (360x640)
+capture: info 360x640 thumb=[x 181.0 w 153.0] card=[x 181.0 w 153.0] pad=8
+capture: PASS P4/F4 thumbnail is a square over the card's full width (mockup .open is full-bleed; only .meta takes the padding)
+capture: PASS P3/F3 '10×10 · #002' stays inside its card (360x640)
+capture: PASS P3/F3 'Not started' stays inside its card (360x640)
+capture: info 360x640 thumb=[x 18.0 w 153.0] card=[x 18.0 w 153.0] pad=8
+capture: PASS P4/F4 thumbnail is a square over the card's full width (mockup .open is full-bleed; only .meta takes the padding)
+capture: PASS P3/F3 '10×10 · #003' stays inside its card (360x640)
+capture: PASS P3/F3 'Not started' stays inside its card (360x640)
+capture: info 360x640 thumb=[x 181.0 w 153.0] card=[x 181.0 w 153.0] pad=8
+capture: PASS P4/F4 thumbnail is a square over the card's full width (mockup .open is full-bleed; only .meta takes the padding)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-002 at (94, 529)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-000 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-002 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-002 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-002 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-004 at (94, 367)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-006 at (94, 461)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-006 at (94, 309)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-008 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-008 at (94, 251)
+capture: info 360x640 drag 10 press=(94, 251) scroll=1112 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-010 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-010 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-010 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-012 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-012 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-012 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-014 at (94, 389)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-014 at (94, 237)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-016 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-016 at (94, 251)
+capture: info 360x640 drag 20 press=(94, 251) scroll=2096 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-018 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-018 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-020 at (94, 399)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-020 at (94, 247)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-020 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-022 at (94, 229)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-022 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-022 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-024 at (94, 387)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-024 at (94, 235)
+capture: info 360x640 drag 30 press=(94, 235) scroll=3080 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-026 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-026 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-028 at (94, 399)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-028 at (94, 247)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-030 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-032 at (94, 499)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-032 at (94, 235)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-032 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-032 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-032 at (94, 223)
+capture: info 360x640 drag 40 press=(94, 223) scroll=4144 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-034 at (94, 321)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-036 at (94, 415)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-036 at (94, 263)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-038 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-038 at (94, 253)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-040 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-040 at (94, 251)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-040 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-042 at (94, 225)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-042 at (94, 223)
+capture: info 360x640 drag 50 press=(94, 223) scroll=5248 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-042 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-044 at (94, 383)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-044 at (94, 231)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-046 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-046 at (94, 253)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-048 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-048 at (94, 251)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-050 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-050 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-050 at (94, 223)
+capture: info 360x640 drag 60 press=(94, 223) scroll=6344 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-052 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-052 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-052 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-054 at (94, 389)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-054 at (94, 237)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-056 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-056 at (94, 251)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-058 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-058 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-060 at (94, 399)
+capture: info 360x640 drag 70 press=(94, 399) scroll=7416 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-062 at (94, 493)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-062 at (94, 229)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-062 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-062 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-062 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-064 at (94, 323)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-066 at (94, 417)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-066 at (94, 265)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-068 at (94, 399)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-068 at (94, 247)
+capture: info 360x640 drag 80 press=(94, 247) scroll=8488 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-070 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-070 at (94, 253)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-070 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-072 at (94, 227)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-072 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-072 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-074 at (94, 385)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-074 at (94, 233)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-076 at (94, 399)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-076 at (94, 247)
+capture: info 360x640 drag 90 press=(94, 247) scroll=9472 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-078 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-078 at (94, 253)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-080 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-080 at (94, 251)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-080 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-082 at (94, 225)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-082 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-082 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-084 at (94, 383)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-084 at (94, 231)
+capture: info 360x640 drag 100 press=(94, 231) scroll=10456 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-086 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-086 at (94, 253)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-088 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-088 at (94, 251)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-090 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-092 at (94, 495)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-092 at (94, 231)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-092 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-092 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-092 at (94, 223)
+capture: info 360x640 drag 110 press=(94, 223) scroll=11520 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-094 at (94, 325)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-096 at (94, 419)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-096 at (94, 267)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-098 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-098 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-100 at (94, 399)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-100 at (94, 247)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-100 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-102 at (94, 229)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-102 at (94, 223)
+capture: info 360x640 drag 120 press=(94, 223) scroll=12624 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-102 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-104 at (94, 387)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-104 at (94, 235)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-106 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-106 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-108 at (94, 399)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-108 at (94, 247)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-110 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-110 at (94, 253)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-110 at (94, 223)
+capture: info 360x640 drag 130 press=(94, 223) scroll=13720 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-112 at (94, 227)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-112 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-112 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-114 at (94, 385)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-114 at (94, 233)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-116 at (94, 399)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-116 at (94, 247)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-118 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-118 at (94, 253)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-120 at (94, 403)
+capture: info 360x640 drag 140 press=(94, 403) scroll=14792 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-122 at (94, 497)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-122 at (94, 233)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-122 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-122 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-122 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-124 at (94, 319)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-126 at (94, 413)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-126 at (94, 261)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-128 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-128 at (94, 251)
+capture: info 360x640 drag 150 press=(94, 251) scroll=15872 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-130 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-130 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-130 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-132 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-132 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-132 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-134 at (94, 389)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-134 at (94, 237)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-136 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-136 at (94, 251)
+capture: info 360x640 drag 160 press=(94, 251) scroll=16856 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-138 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-138 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-140 at (94, 399)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-140 at (94, 247)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-140 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-142 at (94, 229)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-142 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-142 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-144 at (94, 387)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-144 at (94, 235)
+capture: info 360x640 drag 170 press=(94, 235) scroll=17840 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-146 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-146 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-148 at (94, 399)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-148 at (94, 247)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-150 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-152 at (94, 499)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-152 at (94, 235)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-152 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-152 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-152 at (94, 223)
+capture: info 360x640 drag 180 press=(94, 223) scroll=18904 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-154 at (94, 321)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-156 at (94, 415)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-156 at (94, 263)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-158 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-158 at (94, 253)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-160 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-160 at (94, 251)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-160 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-162 at (94, 225)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-162 at (94, 223)
+capture: info 360x640 drag 190 press=(94, 223) scroll=20008 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-162 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-164 at (94, 383)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-164 at (94, 231)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-166 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-166 at (94, 253)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-168 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-168 at (94, 251)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-170 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-170 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-170 at (94, 223)
+capture: info 360x640 drag 200 press=(94, 223) scroll=21104 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-172 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-172 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-172 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-174 at (94, 389)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-174 at (94, 237)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-176 at (94, 403)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-176 at (94, 251)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-178 at (94, 401)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-178 at (94, 249)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-180 at (94, 399)
+capture: info 360x640 drag 210 press=(94, 399) scroll=22176 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-182 at (94, 493)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-182 at (94, 229)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-182 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-182 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-182 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-184 at (94, 323)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-186 at (94, 417)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-186 at (94, 265)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-188 at (94, 399)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-188 at (94, 247)
+capture: info 360x640 drag 220 press=(94, 247) scroll=23248 view=gallery
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-190 at (94, 405)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-190 at (94, 253)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-190 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-192 at (94, 227)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-192 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-192 at (94, 223)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-194 at (94, 385)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-194 at (94, 233)
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-196 at (94, 399)
+capture: PASS P5/F5 the drag scrolls R2 to the last row of 200 tiles
+capture: PASS P5/F5 no drag raised a tile
+capture: shot 02-portrait-scrolled -> /Users/waigore/Documents/GitHub/simplenono-pr580/docs/playtest/evidence/issue-574/2026-11-05-verify/screenshots/02-portrait-scrolled.png (error 0)
+capture: info 360x640 dragging took 229 card drags; scroll=24115
+capture: info 360x640 pack-199 card rect=[P: (181.0, 386.0), S: (153.0, 236.0)]
+capture: PASS P1/F1 the last row is inside the window after the scroll
+TEL event=open time=1793814074.960 session=issue-574-verify build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P5/F5 a reached below-fold tile opens through C1
+TEL event=leave time=1793814074.981 session=issue-574-verify build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793814074.981 session=issue-574-verify build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS leaving the below-fold puzzle returned to R2
+capture: state dump /Users/waigore/Documents/GitHub/simplenono-pr580/docs/playtest/evidence/issue-574/2026-11-05-verify/logs/state-attempt.json
+capture: RESULT pass
+SEV level=info event=session-end time=1793814075.027 session=issue-574-verify build=4.7.2-stable (official) story=portrait message=
