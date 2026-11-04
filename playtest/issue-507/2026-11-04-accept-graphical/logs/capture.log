@@ -1,0 +1,60 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.318 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 20.1.2, 256 bits)
+libasound.so.2: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libasound.so.2: cannot open shared object file: No such file or directory
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+SEV level=info event=session-start time=1793758712.189 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle message=
+capture: pack accepted=200 rejected=0
+TEL event=reset time=1793758714.408 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+TEL event=reset time=1793758714.408 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+TEL event=open time=1793758714.648 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+capture: PASS DBG.3: pack-004 opens
+TEL event=ready time=1793758714.662 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+TEL event=commit time=1793758714.664 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+capture: PASS mark-input: marks allowed after get-set-ready
+TEL event=mark time=1793758714.952 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+TEL event=commit time=1793758714.954 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+capture: PASS mark-input P1: a real tap fills the clear cell
+capture: PASS mark-input P1: the neighbouring cell is untouched
+capture: shot 04-puzzle-mark-fill -> /tmp/opencode/pt507/final/screenshots/04-puzzle-mark-fill.png (error 0)
+TEL event=mark time=1793758715.371 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+TEL event=commit time=1793758715.373 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+capture: PASS mark-input P2: a second tap clears the filled cell
+capture: shot 05-puzzle-mark-cleared -> /tmp/opencode/pt507/final/screenshots/05-puzzle-mark-cleared.png (error 0)
+TEL event=mark time=1793758715.762 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+TEL event=commit time=1793758715.763 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+TEL event=mark time=1793758715.997 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+TEL event=commit time=1793758715.999 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+capture: PASS mark-input P3: complement on a clear cell ((3, 2)) makes it cross
+capture: shot 06-puzzle-mark-cross -> /tmp/opencode/pt507/final/screenshots/06-puzzle-mark-cross.png (error 0)
+TEL event=leave time=1793758716.311 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+TEL event=commit time=1793758716.312 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+capture: PASS mark-input: Leave returns to the gallery
+TEL event=open time=1793758716.640 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+capture: PASS DBG.3: pack-003 opens for the solve
+TEL event=ready time=1793758716.655 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+TEL event=commit time=1793758716.657 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+TEL event=solved time=1793758717.162 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle outcome=pass
+capture: PASS play-puzzle P1: the fills solve pack-003
+capture: PASS play-puzzle S4: the morph reached Default
+capture: PASS play-puzzle S4: C1 Back is available
+capture: PASS play-puzzle S4: C1 is drawn before any interaction
+capture: PASS result copy: C1 reads 'Back to gallery'
+capture: PASS result: the shell focuses C1 when the morph ends
+capture: C1 label focused, never touched box=[P: (48, 416), S: (804, 38)] samples=30552 darkest=(0.1059, 0.1569, 0.2, 1.0) background=(0.9569, 0.9686, 0.9725, 1.0)
+capture: PASS result: C1's label box is inside the frame (focused, never touched)
+capture: PASS result: C1's fill is Paper (focused, never touched)
+capture: PASS result: C1's glyphs are drawn Ink without interaction (focused, never touched, (0.1059, 0.1569, 0.2, 1.0) vs (0.1059, 0.1569, 0.2, 1.0))
+capture: shot 01-result-back-label-focused -> /tmp/opencode/pt507/final/screenshots/01-result-back-label-focused.png (error 0)
+capture: PASS play-puzzle S4: a real tap on C1 returns to the gallery
+capture: PASS play-puzzle P2: the solved puzzle has a tile
+capture: tile pack-003 status=Done
+capture: PASS play-puzzle P2: the tile reads done
+capture: shot 03-gallery-after-back -> /tmp/opencode/pt507/final/screenshots/03-gallery-after-back.png (error 0)
+capture: state dump /tmp/opencode/pt507/final/logs/state-pack-003.json
+capture: RESULT pass (5 shots, 0 checks failed)
+SEV level=info event=session-end time=1793758718.687 session=issue-507-accept build=main@4953c48 story=PTU-play-puzzle message=
