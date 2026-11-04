@@ -1,0 +1,31 @@
+build=main@9c322b5 engine=4.7.2-stable (official) display=900x1200 display/window/handheld/orientation=1
+capture: PASS AC/tilt: display/window/handheld/orientation is Portrait (1), so the exported Android and iOS apps are locked
+capture: PASS R7: the shell built its F3 lock at launch
+capture: PASS S4/AC cold launch with nothing stored: gallery is the first screen
+capture: PASS S4/AC cold launch with nothing stored: F3 holds portrait
+capture: PASS S4/AC cold launch with nothing stored: the app locked portrait on mobile
+capture: PASS AC: a launch writes no orientation document
+capture: PASS capture: wrote 01-cold-launch-portrait
+capture: PASS AC: no orientation document after the first launch
+capture: PASS fixture: the stored landscape document is written
+capture: PASS R7: the shell built its F3 lock at launch
+capture: PASS S5/AC stored landscape is restored after a relaunch
+capture: PASS S5/AC the restored choice is locked landscape
+capture: PASS capture: wrote 02-relaunch-stored-landscape
+capture: PASS fixture: the stored portrait document is written
+capture: PASS R7: the shell built its F3 lock at launch
+capture: PASS S5/AC a stored portrait is restored and locked
+capture: PASS S5/AC the stored portrait lock is made
+capture: PASS capture: wrote 03-relaunch-stored-portrait
+capture: PASS fixture: the stored landscape document is written
+capture: PASS R7: the shell built its F3 lock at launch
+capture: PASS capture: wrote 04-tilt-left
+capture: PASS capture: wrote 05-tilt-right
+capture: PASS capture: wrote 06-tilt-upright
+capture: PASS P4/F3: no lock was re-made by a tilt
+capture: PASS P4/F3: the held orientation is unchanged after both tilts
+capture: PASS P4/F3: the stored landscape is unchanged after both tilts
+capture: PASS P4/F3: the drawn frame is byte-identical after both tilts
+capture: PASS P4/F3: the frame is still the upright 900x1200 app, not a rotated viewport
+capture: PASS P4/F3: the lock never asks for a sensor orientation
+capture: RESULT pass (6 shots, 29 checks, 0 failed)
