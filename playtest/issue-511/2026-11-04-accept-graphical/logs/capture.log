@@ -1,0 +1,42 @@
+build=main@51dfe86 engine=4.7.2-stable (official) display=900x1200
+capture: PASS R7: the shell built its F3 lock at launch
+capture: PASS S1: a cold launch with nothing stored opens the gallery
+capture: PASS S1/P1: settings opens from the gallery
+capture: PASS S1: the settings view is showing
+capture: PASS AC2: C4 exists on this mobile build
+capture: PASS AC2: C4 label reads copy.orientation
+capture: PASS AC2: C4 shows copy.portrait for the default
+capture: PASS AC2: C1 label reads copy.haptics
+capture: PASS AC2: C2 label reads copy.mute
+capture: PASS AC2: C3 reads copy.back
+capture: PASS AC2/F1: focus order is C1, C2, C4, C3
+capture: PASS AC2: C4 hint is "Locked · no tilt"
+capture: PASS capture: wrote 01-settings-mobile-default-portrait
+capture: PASS S2: C1 toggles haptics
+capture: PASS S2: C1's copy follows the toggle
+capture: PASS capture: wrote 02-settings-haptics-toggled
+capture: PASS S3/P1: Back returns to the gallery
+capture: PASS S3/P1: the gallery is showing
+capture: PASS S3/P1: settings re-opens from the gallery
+capture: PASS S3/P2: the haptics choice stuck
+capture: PASS S4: C4 asked for landscape
+capture: PASS S4/AC3: the lock was made landscape at once
+capture: PASS S4/AC3: the held F3 value is landscape
+capture: PASS S4/AC3: SCH-preferences F3 is stored as landscape
+capture: PASS S4/AC3: C4 now shows copy.landscape
+capture: PASS S4/AC3: the screen stays on Settings, no relaunch
+capture: PASS capture: wrote 03-settings-c4-landscape
+capture: PASS R7: the shell built its F3 lock at launch
+capture: PASS S5/P4: the stored landscape is restored after a relaunch
+capture: PASS S5/P4: the restored landscape is locked on mobile
+capture: PASS S5/AC3: the default document was not the only write — the control's value persisted
+capture: PASS S5: settings opens on the relaunch
+capture: PASS S5/AC3: C4 shows the restored landscape
+capture: PASS capture: wrote 04-relaunch-stored-landscape-settings
+capture: PASS P4/F3: no lock was re-made by a tilt
+capture: PASS P4/F3: the held orientation is unchanged after both tilts
+capture: PASS P4/F3: the stored landscape is unchanged after both tilts
+capture: PASS P4/F3: the drawn frame is byte-identical after both tilts
+capture: PASS P4/F3: the frame is still the upright 900x1200 app
+capture: PASS capture: wrote 05-relaunch-after-tilts-upright
+capture: RESULT pass (5 shots, 40 checks, 0 failed)
