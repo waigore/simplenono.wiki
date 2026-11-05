@@ -1,0 +1,127 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M5 (Apple9)
+
+capture: PASS fixture: this desktop host runs the unlocked orientation rule
+capture: PASS fixture: pack-000 opens from the gallery
+capture: PASS S1/AC portrait 10x10 (pack-000): UI-puzzle is the view
+capture: PASS AC portrait 10x10 (pack-000): equal horizontal leftover in R2 (L=3.0 R=4.0)
+capture: PASS AC portrait 10x10 (pack-000): equal vertical leftover in R2 (T=281.0 B=281.0)
+capture: PASS AC portrait 10x10 (pack-000): R2 still fills what R1 and R3 leave (board=(868.0, 1418.0) area=(868.0, 1418.0))
+capture: PASS S1/AC portrait 10x10 (pack-000): the framed board sits inside R2 ([P: (16.0, 91.0), S: (868.0, 1418.0)])
+capture: PASS S1/AC portrait 10x10 (pack-000): the whole screen frame holds it ((900, 1600))
+capture: PASS S1/AC portrait 10x10 (pack-000): the frame has its padding all round
+capture: PASS P3/AC portrait 10x10 (pack-000): every row and column clue fits its bar (clipped: none)
+capture: PASS P3/AC portrait 10x10 (pack-000): no clue paints outside the frame (outside: 0)
+capture: PASS UIS.T1 portrait 10x10 (pack-000): the clue face is 35 px, at least the 7 px floor
+capture: PASS F3 portrait 10x10 (pack-000): the board is not scaled, scrolled or zoomed
+capture: PASS P3/AC portrait 10x10 (pack-000): the board is drawn at its own cells (100)
+capture: PASS capture: wrote 01-portrait-10x10
+capture: PASS paint portrait 10x10 (pack-000): empty-board sample ran (100 cells)
+capture: PASS fixture: pack-010 opens from the gallery
+capture: PASS S1/AC portrait 15x15 (pack-010): UI-puzzle is the view
+capture: PASS AC portrait 15x15 (pack-010): equal horizontal leftover in R2 (L=8.0 R=8.0)
+capture: PASS AC portrait 15x15 (pack-010): equal vertical leftover in R2 (T=284.0 B=285.0)
+capture: PASS AC portrait 15x15 (pack-010): R2 still fills what R1 and R3 leave (board=(868.0, 1418.0) area=(868.0, 1418.0))
+capture: PASS S1/AC portrait 15x15 (pack-010): the framed board sits inside R2 ([P: (16.0, 91.0), S: (868.0, 1418.0)])
+capture: PASS S1/AC portrait 15x15 (pack-010): the whole screen frame holds it ((900, 1600))
+capture: PASS S1/AC portrait 15x15 (pack-010): the frame has its padding all round
+capture: PASS P3/AC portrait 15x15 (pack-010): every row and column clue fits its bar (clipped: none)
+capture: PASS P3/AC portrait 15x15 (pack-010): no clue paints outside the frame (outside: 0)
+capture: PASS UIS.T1 portrait 15x15 (pack-010): the clue face is 24 px, at least the 7 px floor
+capture: PASS F3 portrait 15x15 (pack-010): the board is not scaled, scrolled or zoomed
+capture: PASS P3/AC portrait 15x15 (pack-010): the board is drawn at its own cells (225)
+capture: PASS capture: wrote 02-portrait-15x15
+capture: PASS paint portrait 15x15 (pack-010): empty-board sample ran (225 cells)
+capture: PASS fixture: pack-180 opens from the gallery
+capture: PASS S1/AC portrait 20x20 (pack-180): UI-puzzle is the view
+capture: PASS AC portrait 20x20 (pack-180): equal horizontal leftover in R2 (L=0.0 R=1.0)
+capture: PASS AC portrait 20x20 (pack-180): equal vertical leftover in R2 (T=293.0 B=293.0)
+capture: PASS AC portrait 20x20 (pack-180): R2 still fills what R1 and R3 leave (board=(868.0, 1418.0) area=(868.0, 1418.0))
+capture: PASS S1/AC portrait 20x20 (pack-180): the framed board sits inside R2 ([P: (16.0, 91.0), S: (868.0, 1418.0)])
+capture: PASS S1/AC portrait 20x20 (pack-180): the whole screen frame holds it ((900, 1600))
+capture: PASS S1/AC portrait 20x20 (pack-180): the frame has its padding all round
+capture: PASS P3/AC portrait 20x20 (pack-180): every row and column clue fits its bar (clipped: none)
+capture: PASS P3/AC portrait 20x20 (pack-180): no clue paints outside the frame (outside: 0)
+capture: PASS UIS.T1 portrait 20x20 (pack-180): the clue face is 18 px, at least the 7 px floor
+capture: PASS F3 portrait 20x20 (pack-180): the board is not scaled, scrolled or zoomed
+capture: PASS P3/AC portrait 20x20 (pack-180): the board is drawn at its own cells (400)
+capture: PASS capture: wrote 03-portrait-20x20
+capture: PASS paint portrait 20x20 (pack-180): empty-board sample ran (400 cells)
+capture: PASS fixture: pack-180 opens from the gallery
+capture: PASS P3/AC portrait 20x20 (pack-180) after the pause intent: opening settings from the puzzle asks for the pause
+capture: PASS P3/AC portrait 20x20 (pack-180) after the pause intent: settings is the view
+capture: PASS P3/AC portrait 20x20 (pack-180) after the pause intent: the attempt is paused
+capture: PASS P3/AC portrait 20x20 (pack-180) after the pause intent: returning resumes the puzzle
+capture: PASS AC portrait 20x20 (pack-180) after the pause intent: equal horizontal leftover in R2 (L=0.0 R=1.0)
+capture: PASS AC portrait 20x20 (pack-180) after the pause intent: equal vertical leftover in R2 (T=293.0 B=293.0)
+capture: PASS AC portrait 20x20 (pack-180) after the pause intent: R2 still fills what R1 and R3 leave (board=(868.0, 1418.0) area=(868.0, 1418.0))
+capture: PASS S1/AC portrait 20x20 (pack-180) after the pause intent: the framed board sits inside R2 ([P: (16.0, 91.0), S: (868.0, 1418.0)])
+capture: PASS S1/AC portrait 20x20 (pack-180) after the pause intent: the whole screen frame holds it ((900, 1600))
+capture: PASS S1/AC portrait 20x20 (pack-180) after the pause intent: the frame has its padding all round
+capture: PASS P3/AC portrait 20x20 (pack-180) after the pause intent: every row and column clue fits its bar (clipped: none)
+capture: PASS P3/AC portrait 20x20 (pack-180) after the pause intent: no clue paints outside the frame (outside: 0)
+capture: PASS UIS.T1 portrait 20x20 (pack-180) after the pause intent: the clue face is 18 px, at least the 7 px floor
+capture: PASS F3 portrait 20x20 (pack-180) after the pause intent: the board is not scaled, scrolled or zoomed
+capture: PASS P3/AC portrait 20x20 (pack-180) after the pause intent: the board is drawn at its own cells (400)
+capture: PASS capture: wrote 04-portrait-20x20-paused
+capture: PASS fixture: pack-180 opens from the gallery
+capture: PASS P3/AC portrait 20x20 with included marks: 163 fills and a cross are drawn in their cells
+capture: PASS AC portrait 20x20 with included marks: equal horizontal leftover in R2 (L=0.0 R=1.0)
+capture: PASS AC portrait 20x20 with included marks: equal vertical leftover in R2 (T=293.0 B=293.0)
+capture: PASS AC portrait 20x20 with included marks: R2 still fills what R1 and R3 leave (board=(868.0, 1418.0) area=(868.0, 1418.0))
+capture: PASS S1/AC portrait 20x20 with included marks: the framed board sits inside R2 ([P: (16.0, 91.0), S: (868.0, 1418.0)])
+capture: PASS S1/AC portrait 20x20 with included marks: the whole screen frame holds it ((900, 1600))
+capture: PASS S1/AC portrait 20x20 with included marks: the frame has its padding all round
+capture: PASS P3/AC portrait 20x20 with included marks: every row and column clue fits its bar (clipped: none)
+capture: PASS P3/AC portrait 20x20 with included marks: no clue paints outside the frame (outside: 0)
+capture: PASS UIS.T1 portrait 20x20 with included marks: the clue face is 18 px, at least the 7 px floor
+capture: PASS F3 portrait 20x20 with included marks: the board is not scaled, scrolled or zoomed
+capture: PASS P3/AC portrait 20x20 with included marks: the board is drawn at its own cells (400)
+capture: PASS capture: wrote 05-portrait-20x20-marks
+capture: PASS paint portrait 20x20 with included marks: every sampled cell interior is a C1-C4 swatch (0 of 3591 not)
+capture: PASS paint portrait 20x20 with included marks: every clear cell interior is Paper (0 of 399 not)
+capture: PASS paint portrait 20x20 with included marks: filled cell interiors show Ink (163 of 163 filled)
+capture: PASS S1/AC landscape: the window really turned to landscape
+capture: PASS fixture: pack-180 opens from the gallery
+capture: PASS S1/AC landscape 20x20 (pack-180): UI-puzzle is the view
+capture: PASS AC landscape 20x20 (pack-180): equal horizontal leftover in R2 (L=396.0 R=397.0)
+capture: PASS AC landscape 20x20 (pack-180): equal vertical leftover in R2 (T=9.0 B=10.0)
+capture: PASS AC landscape 20x20 (pack-180): R2 still fills what R1 and R3 leave (board=(1568.0, 762.0) area=(1568.0, 762.0))
+capture: PASS S1/AC landscape 20x20 (pack-180): the framed board sits inside R2 ([P: (16.0, 69.0), S: (1568.0, 762.0)])
+capture: PASS S1/AC landscape 20x20 (pack-180): the whole screen frame holds it ((1600, 900))
+capture: PASS S1/AC landscape 20x20 (pack-180): the frame has its padding all round
+capture: PASS P3/AC landscape 20x20 (pack-180): every row and column clue fits its bar (clipped: none)
+capture: PASS P3/AC landscape 20x20 (pack-180): no clue paints outside the frame (outside: 0)
+capture: PASS UIS.T1 landscape 20x20 (pack-180): the clue face is 16 px, at least the 7 px floor
+capture: PASS F3 landscape 20x20 (pack-180): the board is not scaled, scrolled or zoomed
+capture: PASS P3/AC landscape 20x20 (pack-180): the board is drawn at its own cells (400)
+capture: PASS capture: wrote 06-landscape-20x20
+capture: PASS paint landscape 20x20 (pack-180): empty-board sample ran (400 cells)
+capture: PASS fixture: pack-180 opens from the gallery
+capture: PASS AC viewport 360x640: equal horizontal leftover in R2 (L=6.0 R=7.0)
+capture: PASS AC viewport 360x640: equal vertical leftover in R2 (T=105.0 B=105.0)
+capture: PASS AC viewport 360x640: R2 still fills what R1 and R3 leave (board=(328.0, 512.0) area=(328.0, 512.0))
+capture: PASS S1/AC viewport 360x640: the framed board sits inside R2 ([P: (16.0, 64.0), S: (328.0, 512.0)])
+capture: PASS S1/AC viewport 360x640: the whole screen frame holds it ((360, 640))
+capture: PASS S1/AC viewport 360x640: the frame has its padding all round
+capture: PASS P3/AC viewport 360x640: every row and column clue fits its bar (clipped: none)
+capture: PASS P3/AC viewport 360x640: no clue paints outside the frame (outside: 0)
+capture: PASS UIS.T1 viewport 360x640: the clue face is 7 px, at least the 7 px floor
+capture: PASS F3 viewport 360x640: the board is not scaled, scrolled or zoomed
+capture: PASS P3/AC viewport 360x640: the board is drawn at its own cells (400)
+capture: PASS capture: wrote 07-360x640-20x20
+capture: PASS paint viewport 360x640: empty-board sample ran (400 cells)
+capture: PASS fixture: pack-180 opens from the gallery
+capture: PASS AC viewport 640x360: equal horizontal leftover in R2 (L=192.0 R=193.0)
+capture: PASS AC viewport 640x360: equal vertical leftover in R2 (T=9.0 B=9.0)
+capture: PASS AC viewport 640x360: R2 still fills what R1 and R3 leave (board=(608.0, 232.0) area=(608.0, 232.0))
+capture: PASS S1/AC viewport 640x360: the framed board sits inside R2 ([P: (16.0, 64.0), S: (608.0, 232.0)])
+capture: PASS S1/AC viewport 640x360: the whole screen frame holds it ((640, 360))
+capture: PASS S1/AC viewport 640x360: the frame has its padding all round
+capture: PASS P3/AC viewport 640x360: every row and column clue fits its bar (clipped: none)
+capture: PASS P3/AC viewport 640x360: no clue paints outside the frame (outside: 0)
+capture: PASS UIS.T1 viewport 640x360: the clue face is 7 px, at least the 7 px floor
+capture: PASS F3 viewport 640x360: the board is not scaled, scrolled or zoomed
+capture: PASS P3/AC viewport 640x360: the board is drawn at its own cells (400)
+capture: PASS capture: wrote 08-640x360-20x20
+capture: PASS paint viewport 640x360: empty-board sample ran (400 cells)
