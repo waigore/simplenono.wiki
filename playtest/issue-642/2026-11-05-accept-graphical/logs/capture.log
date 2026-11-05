@@ -1,0 +1,46 @@
+build=main@2f905b80 engine=4.7.2-stable (official) display=Apple M5 (Apple9)
+PASS seed: the progress document is written (error 0)
+PASS S1: the app boots into UI-gallery
+PASS gallery drew pack-000
+capture: viewport 360x640 gallery=(360.0, 640.0)
+PASS PTU-gallery-layout P2: 360×640 keeps 2 columns
+PASS PTU-gallery-layout P1: page margin is present
+PASS PTU-gallery-layout P4: thumbnail region is square
+shot 01-gallery-first-viewport error=0
+PASS not-started: pack-000 tile exists
+PASS AC status: pack-000 shows Not started (got 'Not started')
+PASS AC PB: pack-000 has no Best line
+PASS AC Reset: pack-000 withdraws C2
+PASS AC Reset: pack-000 does not draw C2
+PASS US1.3: pack-000 draws the placeholder, not a picture
+capture: placeholder not-started pack-000 box=[P: (42.2, 179.2), S: (96.6, 96.6)] samples=9409 ink=223 (0.024) rule=406 darkest=(0.1059, 0.1569, 0.2, 1.0) lightest=(0.9569, 0.9686, 0.9725, 1.0)
+PASS not-started pack-000: the thumb inset is inside the frame
+PASS not-started pack-000: the thumb fill is Paper ((0.9569, 0.9686, 0.9725, 1.0) vs (0.9569, 0.9686, 0.9725, 1.0))
+PASS not-started pack-000: the centered mark is Ink ((0.1059, 0.1569, 0.2, 1.0) vs (0.1059, 0.1569, 0.2, 1.0))
+PASS not-started pack-000: Ink pixels form the question mark (223)
+PASS not-started pack-000: Ink is sparse (box+?), not a filled mini-grid (fraction 0.024)
+PASS not-started pack-000: the inset RULE frame is drawn (406 Rule pixels)
+shot 02-tile-not-started error=0
+PASS in-progress: pack-001 tile exists
+PASS AC status: pack-001 shows In progress (got 'In progress')
+PASS AC PB: pack-001 has no Best line
+PASS AC Reset: pack-001 allows C2 while in progress
+PASS AC Reset: pack-001 draws C2
+PASS US1.3: pack-001 (in progress, not ever-completed) keeps the placeholder
+capture: placeholder in-progress pack-001 box=[P: (213.2, 179.2), S: (96.6, 96.6)] samples=9409 ink=223 (0.024) rule=406 darkest=(0.1059, 0.1569, 0.2, 1.0) lightest=(0.9569, 0.9686, 0.9725, 1.0)
+PASS in-progress pack-001: the thumb inset is inside the frame
+PASS in-progress pack-001: the thumb fill is Paper ((0.9569, 0.9686, 0.9725, 1.0) vs (0.9569, 0.9686, 0.9725, 1.0))
+PASS in-progress pack-001: the centered mark is Ink ((0.1059, 0.1569, 0.2, 1.0) vs (0.1059, 0.1569, 0.2, 1.0))
+PASS in-progress pack-001: Ink pixels form the question mark (223)
+PASS in-progress pack-001: Ink is sparse (box+?), not a filled mini-grid (fraction 0.024)
+PASS in-progress pack-001: the inset RULE frame is drawn (406 Rule pixels)
+shot 03-tile-in-progress error=0
+PASS ever-completed: pack-003 tile exists
+PASS AC status: pack-003 shows Done (got 'Done')
+PASS AC PB: pack-003 shows Best {time} (got 'Best 1:01')
+PASS AC Reset: pack-003 allows C2 when ever-completed
+PASS AC Reset: pack-003 draws C2
+PASS US1.2 / GS.gallery-thumbnail: pack-003 draws the solution thumbnail
+shot 04-tile-ever-completed error=0
+capture: done tile pack-003 shows_picture=true status='Done' best='Best 1:01' reset=true
+capture: RESULT pass (4 shots, 0 failed)
