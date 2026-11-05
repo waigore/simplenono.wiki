@@ -1,0 +1,31 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.318 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 20.1.2, 256 bits)
+libasound.so.2: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libasound.so.2: cannot open shared object file: No such file or directory
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+SEV level=info event=session-start time=1793842127.423 session=issue-562-accept-pause build=main@6ec4077 story=PTU-leave-resume message=
+capture: phase=pause pack accepted=200 rejected=0 viewport=(900, 1200)
+capture: PASS pack: no entry is rejected
+capture: PASS relaunch: pause-expect.json from the paused session was read
+capture: PASS S5: pack-019's tile is drawn after relaunch
+capture: S5 tile after pause-quit reads 'In progress'
+capture: PASS S5: the tile reads In progress after the pause-quit
+capture: shot 13-gallery-019-after-pause-quit -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261105T011133657888Z/docs/playtest/evidence/issue-562/2026-11-05-accept-graphical/screenshots/13-gallery-019-after-pause-quit.png (error 0)
+TEL event=open time=1793842129.158 session=issue-562-accept-pause build=main@6ec4077 story=PTU-leave-resume outcome=pass
+capture: PASS S5: UI-gallery.C1 reopens the tile
+capture: PASS S5: the puzzle screen shows
+TEL event=ready time=1793842129.188 session=issue-562-accept-pause build=main@6ec4077 story=PTU-leave-resume outcome=pass
+capture: PASS P3: the marks committed at the pause are restored (3 vs 3)
+capture: PASS P3: elapsed restores from 11 (now 11)
+capture: PASS P3: the attempt is in progress after the pause-quit
+capture: PASS P3: no auto-cross on the reopened board
+capture: PASS P3: elapsed ticks again (11 -> 15)
+capture: PASS P3: marks are allowed after Ready
+capture: shot 14-puzzle-019-after-pause-quit -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261105T011133657888Z/docs/playtest/evidence/issue-562/2026-11-05-accept-graphical/screenshots/14-puzzle-019-after-pause-quit.png (error 0)
+capture: state dump /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261105T011133657888Z/docs/playtest/evidence/issue-562/2026-11-05-accept-graphical/logs/state-pack-019.json
+capture: RESULT pass phase=pause (2 shots, 0 checks failed, graphical)
+SEV level=info event=session-end time=1793842129.594 session=issue-562-accept-pause build=main@6ec4077 story=PTU-leave-resume message=
