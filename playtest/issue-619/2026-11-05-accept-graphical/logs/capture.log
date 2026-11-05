@@ -1,0 +1,161 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.318 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 20.1.2, 256 bits)
+libasound.so.2: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libasound.so.2: cannot open shared object file: No such file or directory
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+SEV level=info event=session-start time=1793859601.705 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim message=
+capture: pack accepted=200 rejected=0
+TEL event=reset time=1793859604.024 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS prefix: DBG.3 fixture pack-000 resets
+TEL event=open time=1793859604.045 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS prefix: DBG.3 opens pack-000
+TEL event=ready time=1793859604.185 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS prefix: ready after the get-set-ready beat
+capture: PASS prefix: marks are allowed
+capture: PASS S1: row 0 has no clue and no fill (row 0 clues=[] observed=["dim"])
+capture: row 0 clues=[] observed=["dim"]
+capture: PASS S1: row 1 has no clue and no fill (row 1 clues=[] observed=["dim"])
+capture: row 1 clues=[] observed=["dim"]
+TEL event=mark time=1793859604.451 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859604.452 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS S2/P1: row 8 `1 4`, one fill (row 8 clues=[1, 4] observed=["dim", "highlighted"])
+capture: row 8 clues=[1, 4] observed=["dim", "highlighted"]
+capture: PASS S2/P1: column 0 `1 1`, one fill (column 0 clues=[1, 1] observed=["dim", "highlighted"])
+capture: column 0 clues=[1, 1] observed=["dim", "highlighted"]
+capture: shot 01-prefix-mixed -> /tmp/opencode/issue-619-accept/screenshots/01-prefix-mixed.png (error 0)
+TEL event=leave time=1793859605.456 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859605.457 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=open time=1793859605.943 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=ready time=1793859606.139 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS reopen: the cue after C1 leave and the gallery tile reopen ([], row 8 ["dim", "highlighted"])
+capture: shot 08-reopened-cue -> /tmp/opencode/issue-619-accept/screenshots/08-reopened-cue.png (error 0)
+TEL event=reset time=1793859606.399 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS break: DBG.3 fixture pack-000 resets
+TEL event=open time=1793859606.422 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS break: DBG.3 opens pack-000
+TEL event=ready time=1793859606.496 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS break: ready after the get-set-ready beat
+capture: PASS break: marks are allowed
+TEL event=mark time=1793859606.804 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859606.806 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859607.160 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859607.162 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859607.615 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859607.617 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS S3/P2: column 5 `3 1`, island of three (column 5 clues=[3, 1] observed=["dim", "highlighted"])
+capture: column 5 clues=[3, 1] observed=["dim", "highlighted"]
+TEL event=mark time=1793859608.200 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859608.202 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859608.502 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859608.504 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859608.884 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859608.886 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS S3/P2: row 7 `3`, exactly filled (row 7 clues=[3] observed=["dim"])
+capture: row 7 clues=[3] observed=["dim"]
+TEL event=mark time=1793859609.512 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859609.514 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS S3/P2: row 7 `3`, island of two after the clear (row 7 clues=[3] observed=["highlighted"])
+capture: row 7 clues=[3] observed=["highlighted"]
+capture: PASS S3/P2: column 5 still matches after the break elsewhere (column 5 clues=[3, 1] observed=["dim", "highlighted"])
+capture: column 5 clues=[3, 1] observed=["dim", "highlighted"]
+capture: shot 02-break-undim -> /tmp/opencode/issue-619-accept/screenshots/02-break-undim.png (error 0)
+TEL event=reset time=1793859610.181 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS error: DBG.3 fixture pack-000 resets
+TEL event=open time=1793859610.203 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS error: DBG.3 opens pack-000
+TEL event=ready time=1793859610.284 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS error: ready after the get-set-ready beat
+capture: PASS error: marks are allowed
+TEL event=mark time=1793859610.554 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859610.556 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS P1/I2: row 8 `1 4`, island `1` matches (row 8 clues=[1, 4] observed=["dim", "highlighted"])
+capture: row 8 clues=[1, 4] observed=["dim", "highlighted"]
+TEL event=mark time=1793859611.125 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859611.127 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859611.455 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859611.456 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859611.727 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859611.729 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859611.970 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859611.972 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859612.202 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859612.204 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS P1/I2: row 8 island 0 is still the `1` of the clue ([1, 5])
+capture: PASS P1/I2: row 8 contradicts its clue
+capture: PASS P1/I2: row 8 with its island of five (row 8 clues=[1, 4] observed=["contradiction", "contradiction"])
+capture: row 8 clues=[1, 4] observed=["contradiction", "contradiction"]
+capture: shot 03-error-over-dim -> /tmp/opencode/issue-619-accept/screenshots/03-error-over-dim.png (error 0)
+TEL event=reset time=1793859612.555 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS incomplete: DBG.3 fixture pack-000 resets
+TEL event=open time=1793859612.577 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS incomplete: DBG.3 opens pack-000
+TEL event=ready time=1793859612.655 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS incomplete: ready after the get-set-ready beat
+capture: PASS incomplete: marks are allowed
+TEL event=mark time=1793859612.885 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859612.887 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859613.121 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859613.122 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS S2: row 7 `3`, two fills toward it (row 7 clues=[3] observed=["highlighted"])
+capture: row 7 clues=[3] observed=["highlighted"]
+capture: shot 04-incomplete-island -> /tmp/opencode/issue-619-accept/screenshots/04-incomplete-island.png (error 0)
+TEL event=reset time=1793859613.583 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS column: DBG.3 fixture pack-000 resets
+TEL event=open time=1793859613.619 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS column: DBG.3 opens pack-000
+TEL event=ready time=1793859613.723 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS column: ready after the get-set-ready beat
+capture: PASS column: marks are allowed
+TEL event=mark time=1793859613.977 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859613.980 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859614.327 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859614.329 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859614.616 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859614.617 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS S2/P1: column 6 `3 2`, island of three (column 6 clues=[3, 2] observed=["dim", "highlighted"])
+capture: column 6 clues=[3, 2] observed=["dim", "highlighted"]
+capture: shot 05-column-prefix -> /tmp/opencode/issue-619-accept/screenshots/05-column-prefix.png (error 0)
+TEL event=mark time=1793859614.989 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859614.991 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS S4/P3: the cross after the island keeps it three long (column 6 clues=[3, 2] observed=["dim", "highlighted"])
+capture: column 6 clues=[3, 2] observed=["dim", "highlighted"]
+TEL event=mark time=1793859615.345 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859615.347 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859615.553 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859615.555 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS S4/P3/P4: column 6 `3 2`, islands three then two (column 6 clues=[3, 2] observed=["dim", "dim"])
+capture: column 6 clues=[3, 2] observed=["dim", "dim"]
+capture: shot 06-cross-splits -> /tmp/opencode/issue-619-accept/screenshots/06-cross-splits.png (error 0)
+TEL event=reset time=1793859615.878 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS full: DBG.3 fixture pack-000 resets
+TEL event=open time=1793859615.900 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS full: DBG.3 opens pack-000
+TEL event=ready time=1793859615.958 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS full: ready after the get-set-ready beat
+capture: PASS full: marks are allowed
+TEL event=mark time=1793859616.139 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859616.141 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859616.364 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859616.366 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859616.587 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859616.589 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859616.826 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859616.828 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859617.095 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859617.097 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859617.372 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859617.374 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859617.657 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859617.660 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=mark time=1793859617.896 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+TEL event=commit time=1793859617.898 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim outcome=pass
+capture: PASS S5/P4: row 6 `6 2`, exactly realized (row 6 clues=[6, 2] observed=["dim", "dim"])
+capture: row 6 clues=[6, 2] observed=["dim", "dim"]
+capture: shot 07-full-line -> /tmp/opencode/issue-619-accept/screenshots/07-full-line.png (error 0)
+capture: state dump /tmp/opencode/issue-619-accept/logs/state-pack-000.json
+capture: RESULT pass (8 shots, 0 checks failed)
+SEV level=info event=session-end time=1793859618.463 session=issue-619-accept build=main@6d1d7bb story=PTD-clue-dim message=
