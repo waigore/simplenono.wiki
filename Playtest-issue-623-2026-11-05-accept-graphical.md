@@ -5,7 +5,7 @@
 - **Build:** `main` at `7d69040` (deliverable, PR #636; `game/` unchanged after it)
 - **Session:** `issue-623-accept`, Godot 4.7.2, desktop 1280×800 and mobile 390×844, Xvfb/llvmpipe, fresh `user://`
 - **Coverage mode:** `full` · graphical
-- **Verdict:** **pass** — `capture: RESULT pass (10 shots, 0 checks failed)`, 55 `capture: PASS` checks
+- **Verdict:** **pass** — `capture: RESULT pass (10 shots, 0 checks failed)`, 52 `capture: PASS` checks
 
 In-repo manifest: [`docs/playtest/evidence/issue-623/2026-11-05-accept-graphical/manifest.md`](https://github.com/waigore/simplenono/blob/main/docs/playtest/evidence/issue-623/2026-11-05-accept-graphical/manifest.md) · notes: [`notes.md`](https://github.com/waigore/simplenono/blob/main/docs/playtest/evidence/issue-623/2026-11-05-accept-graphical/notes.md)
 
