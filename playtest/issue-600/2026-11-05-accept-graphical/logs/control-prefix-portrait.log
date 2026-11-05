@@ -1,0 +1,76 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.2 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 20.1.2, 256 bits)
+libasound.so.2: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libasound.so.2: cannot open shared object file: No such file or directory
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+capture: PASS seed: the progress document is written (error 0)
+SEV level=info event=session-start time=1793846341.777 session=issue-600-control build=4.7.2-stable (official) story=- message=
+capture: shot 01-portrait-first -> /tmp/opencode/g600/prefix/01-portrait-first.png (error 0)
+capture: seeded pack-003 { "puzzle_id": "pack-003", "ever_completed": true, "in_progress": true, "marks": { "size": 10, "cells": [["clear", "clear", "clear", "clear", "clear", "clear", "clear", "clear", "clear", "clear"], ["clear", "clear", "clear", "clear", "clear", "clear", "clear", "clear", "clear", "clear"], ["clear", "clear", "clear", "clear", "clear", "clear", "clear", "clear", "fill", "clear"], ["clear", "clear", "clear", "clear", "clear", "clear", "clear", "fill", "fill", "fill"], ["clear", "clear", "clear", "clear", "clear", "clear", "clear", "fill", "fill", "fill"], ["clear", "clear", "clear", "clear", "clear", "clear", "fill", "clear", "fill", "clear"], ["clear", "clear", "clear", "clear", "fill", "fill", "fill", "clear", "fill", "fill"], ["clear", "fill", "fill", "fill", "fill", "fill", "fill", "fill", "fill", "fill"], ["fill", "fill", "fill", "fill", "fill", "fill", "fill", "fill", "fill", "fill"], ["clear", "fill", "fill", "fill", "fill", "fill", "fill", "clear", "fill", "clear"]] }, "elapsed": 42, "personal_best": 61 }
+capture: viewport 360x640
+capture: info 360x640 columns=2 page_margin=18.5 grid_gap=10.00 tile_padding=8 widest=153.0 aspect=1.000 breakpoint=546.0
+capture: PASS P2 columns follow the mockup's share (2 at 360x640)
+capture: PASS P4 thumbnail is a square
+capture: PASS P1 Margin starts inside the window (360x640)
+capture: PASS P1 Margin ends inside the window (360x640)
+capture: PASS P1 Margin starts inside the window vertically (360x640)
+capture: PASS P1 Margin ends inside the window vertically (360x640)
+capture: PASS P1 Greeting starts inside the window (360x640)
+capture: PASS P1 Greeting ends inside the window (360x640)
+capture: PASS P1 Greeting starts inside the window vertically (360x640)
+capture: PASS P1 Greeting ends inside the window vertically (360x640)
+capture: PASS P1 Title starts inside the window (360x640)
+capture: PASS P1 Title ends inside the window (360x640)
+capture: PASS P1 Title starts inside the window vertically (360x640)
+capture: PASS P1 Title ends inside the window vertically (360x640)
+capture: PASS P1 Settings starts inside the window (360x640)
+capture: PASS P1 Settings ends inside the window (360x640)
+capture: PASS P1 Settings starts inside the window vertically (360x640)
+capture: PASS P1 Settings ends inside the window vertically (360x640)
+capture: PASS P1 Grid starts inside the window (360x640)
+capture: PASS P1 Grid ends inside the window (360x640)
+capture: PASS P1 Grid starts inside the window vertically (360x640)
+capture: info 360x640 Grid spans the scroll region: y 147.0 to 24773.0 (scrolled content is allowed to exceed the frame)
+capture: PASS P1 tile-0 starts inside the window (360x640)
+capture: PASS P1 tile-0 ends inside the window (360x640)
+capture: PASS P1 tile-0 starts inside the window vertically (360x640)
+capture: info 360x640 tile-0 spans the scroll region: y 147.0 to 383.0 (scrolled content is allowed to exceed the frame)
+capture: PASS P1 tile-1 starts inside the window (360x640)
+capture: PASS P1 tile-1 ends inside the window (360x640)
+capture: PASS P1 tile-1 starts inside the window vertically (360x640)
+capture: info 360x640 tile-1 spans the scroll region: y 147.0 to 383.0 (scrolled content is allowed to exceed the frame)
+capture: info 360x640 row 0 card rects: [pack-000] P: (18.0, 147.0) S: (153.0, 236.0) | [pack-001] P: (181.0, 147.0) S: (153.0, 236.0)
+capture: PASS P1/F1 the page margin is visible at 360x640
+capture: PASS P1/F1 the last row 0 column stays left of the page margin
+capture: PASS P5 a tappable card to judge the tap legs on at 360x640
+capture: info 360x640 finger tap on pack-000 at (94, 265)
+TEL event=open time=1793846345.069 session=issue-600-control build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P5/F5 a finger tap on C1 opens the tile
+TEL event=leave time=1793846345.131 session=issue-600-control build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793846345.131 session=issue-600-control build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS a pressable card surface exists in the scroll band
+capture: info 360x640 press pack-002 at (94, 565)
+TEL event=open time=1793846345.563 session=issue-600-control build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P5/F5 a drag from C1 scrolls R2
+capture: FAIL P5/F5 a drag from C1 opens no tile
+capture: PASS P5 a tappable card after the scroll at 360x640
+capture: info 360x640 tap after the scroll on pack-000 at (94, 189)
+capture: FAIL P5 the first tap after a scroll drag still opens the tile under the finger
+TEL event=leave time=1793846345.691 session=issue-600-control build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793846345.691 session=issue-600-control build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=open time=1793846346.633 session=issue-600-control build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS P5/F5 a device-0 mouse click on C1 still opens the tile
+TEL event=leave time=1793846346.702 session=issue-600-control build=4.7.2-stable (official) story=portrait outcome=pass
+TEL event=commit time=1793846346.702 session=issue-600-control build=4.7.2-stable (official) story=portrait outcome=pass
+capture: PASS leaving returned to R2
+capture: FAILED P5/F5 a drag from C1 opens no tile
+capture: FAILED P5 the first tap after a scroll drag still opens the tile under the finger
+capture: state dump /tmp/opencode/g600/prefix/logs/state-attempt.json
+capture: RESULT fail (2 failures)
+SEV level=info event=session-end time=1793846346.920 session=issue-600-control build=4.7.2-stable (official) story=portrait message=
