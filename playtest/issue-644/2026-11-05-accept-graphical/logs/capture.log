@@ -1,0 +1,90 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M5 (Apple9)
+
+SEV level=info event=session-start time=1793889836.253 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks message=
+capture: pack accepted=200 rejected=0
+TEL event=reset time=1793889836.364 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+TEL event=open time=1793889836.394 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+capture: PASS DBG.3: pack-004 opens
+capture: PASS ready-and-marks S1: the screen is in get-set-ready (S2) after open
+capture: PASS puzzle R1: ElapsedLabel is drawn
+capture: PASS copy.elapsed: shows 0:00 while open (got '0:00')
+capture: PASS R1 get-set-ready theme font_color: theme font_color is Ink ((0.1059, 0.1569, 0.2, 1.0))
+capture: PASS R1 get-set-ready theme font_color: theme font_color is not Paper ((0.1059, 0.1569, 0.2, 1.0))
+capture: label R1 get-set-ready, never touched box=[P: (823, 22), S: (61, 38)] samples=2318 darkest=(0.1059, 0.1569, 0.2, 1.0) lightest=(0.9569, 0.9686, 0.9725, 1.0) text=0:00
+capture: PASS R1 get-set-ready, never touched: the label box is inside the frame
+capture: PASS R1 get-set-ready, never touched: the fill is Paper ((0.9569, 0.9686, 0.9725, 1.0) vs (0.9569, 0.9686, 0.9725, 1.0))
+capture: PASS R1 get-set-ready, never touched: the glyphs are drawn Ink ((0.1059, 0.1569, 0.2, 1.0) vs (0.1059, 0.1569, 0.2, 1.0))
+capture: shot 01-puzzle-elapsed-get-set-ready -> /Users/waigore/Documents/GitHub/simplenono_all/1/.orc/worktrees/issue-workflow-accept-agent-1-20261105T143958087949Z/docs/playtest/evidence/issue-644/2026-11-05-accept-graphical/screenshots/01-puzzle-elapsed-get-set-ready.png (error 0)
+capture: PASS ready-and-marks P1: a mark during get-set-ready does not stick
+capture: PASS ready-and-marks P1: the blocked mark left the attempt not started
+TEL event=ready time=1793889836.778 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+capture: PASS ready-and-marks S2: ready after the beat
+capture: PASS ready-and-marks P1: marks allowed after ready
+capture: ready elapsed_text=0:01 attempt.elapsed=1
+capture: PASS GS.solve-elapsed: ticks while Ready (1)
+capture: PASS copy.elapsed: shows advanced m:ss while Ready (got '0:01')
+capture: PASS R1 ready theme font_color: theme font_color is Ink ((0.1059, 0.1569, 0.2, 1.0))
+capture: PASS R1 ready theme font_color: theme font_color is not Paper ((0.1059, 0.1569, 0.2, 1.0))
+capture: label R1 ready, ticking box=[P: (823, 22), S: (61, 38)] samples=2318 darkest=(0.1059, 0.1569, 0.2, 1.0) lightest=(0.9569, 0.9686, 0.9725, 1.0) text=0:01
+capture: PASS R1 ready, ticking: the label box is inside the frame
+capture: PASS R1 ready, ticking: the fill is Paper ((0.9569, 0.9686, 0.9725, 1.0) vs (0.9569, 0.9686, 0.9725, 1.0))
+capture: PASS R1 ready, ticking: the glyphs are drawn Ink ((0.1059, 0.1569, 0.2, 1.0) vs (0.1059, 0.1569, 0.2, 1.0))
+capture: shot 02-puzzle-elapsed-ready -> /Users/waigore/Documents/GitHub/simplenono_all/1/.orc/worktrees/issue-workflow-accept-agent-1-20261105T143958087949Z/docs/playtest/evidence/issue-644/2026-11-05-accept-graphical/screenshots/02-puzzle-elapsed-ready.png (error 0)
+TEL event=mark time=1793889838.417 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+TEL event=commit time=1793889838.418 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+capture: PASS mark-input P1: a real tap fills the clear cell
+capture: PASS mark-input P1: the neighbouring cell is untouched
+TEL event=mark time=1793889838.467 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+TEL event=commit time=1793889838.467 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+capture: PASS mark-input P2: a second tap clears the filled cell
+TEL event=mark time=1793889838.509 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+TEL event=commit time=1793889838.509 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+capture: PASS mark-input P3: complement on a clear cell crosses it
+capture: shot 03-puzzle-marks-ready -> /Users/waigore/Documents/GitHub/simplenono_all/1/.orc/worktrees/issue-workflow-accept-agent-1-20261105T143958087949Z/docs/playtest/evidence/issue-644/2026-11-05-accept-graphical/screenshots/03-puzzle-marks-ready.png (error 0)
+capture: PASS ready-and-marks: elapsed banks after the cross before pause (2)
+capture: PASS ready-and-marks S4: C6 shows UI-settings
+capture: PASS ready-and-marks P3: the attempt is paused
+capture: PASS ready-and-marks P3: pause holds elapsed ≥ 2 (2)
+capture: PASS ready-and-marks P3: elapsed is frozen while paused (2 -> 2)
+capture: PASS ready-and-marks P3: marks are blocked while paused
+capture: shot 04-settings-paused -> /Users/waigore/Documents/GitHub/simplenono_all/1/.orc/worktrees/issue-workflow-accept-agent-1-20261105T143958087949Z/docs/playtest/evidence/issue-644/2026-11-05-accept-graphical/screenshots/04-settings-paused.png (error 0)
+capture: PASS ready-and-marks S4: settings Back returns to the puzzle
+capture: PASS ready-and-marks P3: marks allowed again after resume
+capture: PASS copy.elapsed: resume continues from the frozen value (2 -> 3)
+capture: PASS R1 after resume theme font_color: theme font_color is Ink ((0.1059, 0.1569, 0.2, 1.0))
+capture: PASS R1 after resume theme font_color: theme font_color is not Paper ((0.1059, 0.1569, 0.2, 1.0))
+capture: label R1 after resume box=[P: (823, 22), S: (61, 38)] samples=2318 darkest=(0.1059, 0.1569, 0.2, 1.0) lightest=(0.9569, 0.9686, 0.9725, 1.0) text=0:03
+capture: PASS R1 after resume: the label box is inside the frame
+capture: PASS R1 after resume: the fill is Paper ((0.9569, 0.9686, 0.9725, 1.0) vs (0.9569, 0.9686, 0.9725, 1.0))
+capture: PASS R1 after resume: the glyphs are drawn Ink ((0.1059, 0.1569, 0.2, 1.0) vs (0.1059, 0.1569, 0.2, 1.0))
+capture: shot 05-puzzle-elapsed-after-resume -> /Users/waigore/Documents/GitHub/simplenono_all/1/.orc/worktrees/issue-workflow-accept-agent-1-20261105T143958087949Z/docs/playtest/evidence/issue-644/2026-11-05-accept-graphical/screenshots/05-puzzle-elapsed-after-resume.png (error 0)
+TEL event=leave time=1793889842.389 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+TEL event=commit time=1793889842.389 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+capture: PASS leave-resume S2: C1 Leave returns to the gallery
+capture: PASS leave-resume S2: pack-004 has a tile
+capture: tile pack-004 status=In progress
+capture: PASS leave-resume S2: the tile reads in progress
+capture: shot 06-gallery-in-progress -> /Users/waigore/Documents/GitHub/simplenono_all/1/.orc/worktrees/issue-workflow-accept-agent-1-20261105T143958087949Z/docs/playtest/evidence/issue-644/2026-11-05-accept-graphical/screenshots/06-gallery-in-progress.png (error 0)
+capture: PASS leave-resume S3: the tile is reachable
+TEL event=open time=1793889842.461 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+capture: PASS leave-resume S3: UI-gallery.C1 raises the tile
+capture: PASS leave-resume S3: UI-gallery.C1 reopens the puzzle
+capture: PASS leave-resume S3: the reopen runs get-set-ready
+capture: PASS leave-resume P1: the marks committed at leave are restored
+TEL event=ready time=1793889842.464 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks outcome=pass
+capture: PASS leave-resume S3: ready after the beat
+capture: PASS leave-resume P1: ready does not change the restored marks
+capture: PASS leave-resume P2: the reopened attempt is in progress
+capture: reopened pack-004 marks={ (3, 9): 2 } elapsed=4 text=0:04
+capture: PASS leave-resume P2: elapsed resumes from the left value (4)
+capture: PASS R1 reopened theme font_color: theme font_color is Ink ((0.1059, 0.1569, 0.2, 1.0))
+capture: PASS R1 reopened theme font_color: theme font_color is not Paper ((0.1059, 0.1569, 0.2, 1.0))
+capture: label R1 reopened, ticking box=[P: (823, 22), S: (61, 38)] samples=2318 darkest=(0.1059, 0.1569, 0.2, 1.0) lightest=(0.9569, 0.9686, 0.9725, 1.0) text=0:04
+capture: PASS R1 reopened, ticking: the label box is inside the frame
+capture: PASS R1 reopened, ticking: the fill is Paper ((0.9569, 0.9686, 0.9725, 1.0) vs (0.9569, 0.9686, 0.9725, 1.0))
+capture: PASS R1 reopened, ticking: the glyphs are drawn Ink ((0.1059, 0.1569, 0.2, 1.0) vs (0.1059, 0.1569, 0.2, 1.0))
+capture: shot 07-puzzle-reopened-elapsed -> /Users/waigore/Documents/GitHub/simplenono_all/1/.orc/worktrees/issue-workflow-accept-agent-1-20261105T143958087949Z/docs/playtest/evidence/issue-644/2026-11-05-accept-graphical/screenshots/07-puzzle-reopened-elapsed.png (error 0)
+capture: state dump /Users/waigore/Documents/GitHub/simplenono_all/1/.orc/worktrees/issue-workflow-accept-agent-1-20261105T143958087949Z/docs/playtest/evidence/issue-644/2026-11-05-accept-graphical/logs/state-pack-004.json
+capture: RESULT pass (7 shots, 0 checks failed)
+SEV level=info event=session-end time=1793889844.016 session=issue-644-accept build=main@d356b1fc story=PTD-ready-and-marks message=

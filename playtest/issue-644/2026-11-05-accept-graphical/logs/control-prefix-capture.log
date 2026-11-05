@@ -1,0 +1,10 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M5 (Apple9)
+
+SEV level=info event=session-start time=1793889870.064 session=session-1793889870 build=4.7.2-stable (official) story=- message=
+TEL event=reset time=1793889870.180 session=session-1793889870 build=4.7.2-stable (official) story=- outcome=pass
+TEL event=open time=1793889870.210 session=session-1793889870 build=4.7.2-stable (official) story=- outcome=pass
+control: theme font_color=(1.0, 1.0, 1.0, 1.0) text=0:00
+control: darkest=(0.9569, 0.9686, 0.9725, 1.0) lightest=(1.0, 1.0, 1.0, 1.0) ink=(0.1059, 0.1569, 0.2, 1.0) paper=(0.9569, 0.9686, 0.9725, 1.0)
+control: shot saved
+SEV level=info event=session-end time=1793889870.274 session=session-1793889870 build=4.7.2-stable (official) story=- message=
