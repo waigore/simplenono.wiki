@@ -1,0 +1,6 @@
+{"puzzle": "pack-188", "attempt": 1, "filled": 80, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-188", "attempt": 2, "filled": 112, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-188", "attempt": 3, "filled": 68, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": false, "ok": false}
+{"puzzle": "pack-188", "attempt": 4, "filled": 100, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-188", "attempt": 5, "filled": 74, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": false, "ok": false}
+{"puzzle": "pack-188", "attempt": 6, "filled": 139, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}

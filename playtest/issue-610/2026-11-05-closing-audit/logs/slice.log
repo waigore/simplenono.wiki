@@ -1,0 +1,68 @@
+{"puzzle": "pack-002", "attempt": 1, "filled": 68, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-002", "attempt": 2, "filled": 49, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-002", "attempt": 3, "filled": 33, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}
+{"puzzle": "pack-049", "attempt": 1, "filled": 76, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-049", "attempt": 2, "filled": 58, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-049", "attempt": 3, "filled": 59, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-049", "attempt": 4, "filled": 120, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": false, "ok": false}
+{"puzzle": "pack-049", "attempt": 5, "filled": 45, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": false, "ok": false}
+{"puzzle": "pack-049", "attempts": 5, "rejected": true}
+{"puzzle": "pack-058", "attempt": 1, "filled": 122, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-058", "attempt": 2, "filled": 78, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}
+{"puzzle": "pack-081", "attempt": 1, "filled": 100, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-081", "attempt": 2, "filled": 66, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-081", "attempt": 3, "filled": 67, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}
+{"puzzle": "pack-083", "attempt": 1, "filled": 101, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}
+{"puzzle": "pack-092", "attempt": 1, "filled": 59, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-092", "attempt": 2, "filled": 84, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-092", "attempt": 3, "filled": 139, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-092", "attempt": 4, "filled": 170, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-092", "attempt": 5, "filled": 128, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-092", "attempts": 5, "rejected": true}
+{"puzzle": "pack-098", "attempt": 1, "filled": 138, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-098", "attempt": 2, "filled": 75, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-098", "attempt": 3, "filled": 150, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-098", "attempt": 4, "filled": 153, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-098", "attempt": 5, "filled": 75, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-098", "attempts": 5, "rejected": true}
+{"puzzle": "pack-111", "attempt": 1, "filled": 64, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}
+{"puzzle": "pack-137", "attempt": 1, "filled": 151, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-137", "attempt": 2, "filled": 82, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-137", "attempt": 3, "filled": 38, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-137", "attempt": 4, "filled": 123, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-137", "attempt": 5, "filled": 38, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": false, "ok": false}
+{"puzzle": "pack-137", "attempts": 5, "rejected": true}
+{"puzzle": "pack-140", "attempt": 1, "filled": 130, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-140", "attempt": 2, "filled": 80, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-140", "attempt": 3, "filled": 166, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-140", "attempt": 4, "filled": 75, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}
+{"puzzle": "pack-144", "attempt": 1, "filled": 88, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}
+{"puzzle": "pack-146", "attempt": 1, "filled": 139, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": false, "ok": false}
+{"puzzle": "pack-146", "attempt": 2, "filled": 44, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-146", "attempt": 3, "filled": 103, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-146", "attempt": 4, "filled": 88, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}
+{"puzzle": "pack-151", "attempt": 1, "filled": 158, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-151", "attempt": 2, "filled": 96, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-151", "attempt": 3, "filled": 90, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}
+{"puzzle": "pack-160", "attempt": 1, "filled": 53, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-160", "attempt": 2, "filled": 33, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": false, "ok": false}
+{"puzzle": "pack-160", "attempt": 3, "filled": 29, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-160", "attempt": 4, "filled": 89, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}
+{"puzzle": "pack-167", "attempt": 1, "filled": 160, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-167", "attempt": 2, "filled": 33, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": false, "ok": false}
+{"puzzle": "pack-167", "attempt": 3, "filled": 40, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-167", "attempt": 4, "filled": 143, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-167", "attempt": 5, "filled": 68, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-167", "attempts": 5, "rejected": true}
+{"puzzle": "pack-184", "attempt": 1, "filled": 94, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-184", "attempt": 2, "transient_error": "Cheaper Inference HTTP 503: {\"error\":{\"type\":\"api_error\",\"message\":\"No compatible route completed this request.\"}}", "retry_in_seconds": 20.0}
+{"puzzle": "pack-184", "attempt": 2, "filled": 103, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-184", "attempt": 3, "filled": 113, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": true, "ok": true}
+{"puzzle": "pack-188", "attempt": 1, "filled": 210, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": false, "ok": false}
+{"puzzle": "pack-188", "attempt": 2, "filled": 168, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-188", "attempt": 3, "filled": 106, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-188", "attempt": 4, "filled": 291, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-188", "attempt": 5, "filled": 147, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-188", "attempts": 5, "rejected": true}
+no accepted picture for: pack-049, pack-092, pack-098, pack-137, pack-167, pack-188
+manifest has no accepted picture for: pack-049, pack-092, pack-098, pack-137, pack-167, pack-188

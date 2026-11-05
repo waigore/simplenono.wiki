@@ -1,0 +1,9 @@
+{"puzzle": "pack-188", "attempt": 1, "filled": 107, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-188", "attempt": 2, "filled": 116, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": true, "ok": false}
+{"puzzle": "pack-188", "attempt": 3, "filled": 91, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": false, "ok": false}
+{"puzzle": "pack-188", "attempt": 4, "filled": 88, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-188", "attempt": 5, "filled": 83, "unique": false, "logic_solved": false, "matches_pixel": false, "in_band": false, "ok": false}
+{"puzzle": "pack-188", "attempt": 6, "filled": 232, "unique": true, "logic_solved": true, "matches_pixel": true, "in_band": false, "ok": false}
+{"puzzle": "pack-188", "attempts": 6, "rejected": true}
+no accepted picture for: pack-188
+manifest has no accepted picture for: pack-188
