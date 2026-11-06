@@ -1,0 +1,339 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.318 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 20.1.2, 256 bits)
+libasound.so.2: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libasound.so.2: cannot open shared object file: No such file or directory
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+SEV level=info event=session-start time=1793932662.096 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 message=
+capture: pack accepted=200
+TEL event=reset time=1793932663.514 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=open time=1793932663.676 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+capture: PASS DBG.3: pack-004 opens
+TEL event=ready time=1793932663.836 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932664.217 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932664.221 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932664.516 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932664.517 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932664.825 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932664.827 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932665.150 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932665.152 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932665.454 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932665.456 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932665.773 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932665.774 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932666.047 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932666.048 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932666.379 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932666.380 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932666.699 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932666.700 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932666.987 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932666.989 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932667.304 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932667.305 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932667.606 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932667.608 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932667.930 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932667.932 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932668.267 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932668.268 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932668.645 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932668.647 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932668.968 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932668.970 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932669.318 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932669.320 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932669.613 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932669.614 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932669.925 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932669.927 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932670.247 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932670.249 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932670.545 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932670.546 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932670.843 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932670.846 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932671.164 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932671.166 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932671.451 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932671.453 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932671.755 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932671.757 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932672.052 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932672.055 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932672.355 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932672.357 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932672.724 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932672.726 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932673.056 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932673.058 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932673.412 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932673.414 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932673.757 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932673.759 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932674.083 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932674.086 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932674.361 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932674.363 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932674.629 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932674.631 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932674.908 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932674.910 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932675.195 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932675.197 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932675.489 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932675.491 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932675.768 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932675.770 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932676.088 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932676.090 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=solved time=1793932676.464 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932676.469 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+capture: clean solve elapsed=0:12
+capture: PASS solve-and-pb: the clean solve reaches the result screen (view 'result')
+capture: clean solve before_elapsed=0
+capture: shot 01-clean-solve-sets-hint-free -> /tmp/opencode/acc6542/screenshots/01-clean-solve-sets-hint-free.png (error 0)
+capture: PASS solve-and-pb P1: the solve sets ever-completed
+capture: PASS solve-and-pb P4: a clean solve sets hint-free
+capture: PASS US1.3: result C1 is available after the morph
+capture: PASS IN.back: result C1 routes back
+capture: PASS result C1: back to the gallery
+capture: PASS O1: the gallery entry carries hint-free
+capture: PASS gallery: pack-004 has a tile
+capture: PASS gallery: the hint-free tile shows the star
+capture: PASS UIS.I1: star size held by the frame (14.0, expected 14.0)
+capture: PASS UIS.I1: star inset held by the frame (6.0, expected 6.0)
+capture: scrolled pack-004 into view
+capture: star gallery star thumb=[P: (32.0, 572.0), S: (404.0, 404.0)] block=[P: (38, 586), S: (20, 20)] samples=400 ink_px=18 metrics=(6.0, 14.0)
+capture: PASS gallery star: the thumb block is inside the frame
+capture: PASS gallery star: the star's Ink pixels are drawn (UIS.I1)
+capture: shot 02-gallery-star-upper-left -> /tmp/opencode/acc6542/screenshots/02-gallery-star-upper-left.png (error 0)
+TEL event=open time=1793932677.953 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+capture: PASS DBG.3: pack-004 reopens
+TEL event=ready time=1793932678.045 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+capture: PASS settings C5: enabling a hint works while paused
+capture: PASS solve-and-pb P4: the open attempt is no longer hint-free eligible
+capture: PASS solve-and-pb P4: enabling a hint during an active attempt clears hint-free
+TEL event=leave time=1793932678.258 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932678.258 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+capture: PASS leave: C1 returns to the gallery
+capture: PASS O1: the gallery entry drops hint-free
+capture: PASS gallery: the voided tile shows no star
+capture: scrolled pack-004 into view
+capture: star gallery after void thumb=[P: (32.0, 572.0), S: (404.0, 404.0)] block=[P: (38, 586), S: (20, 20)] samples=400 ink_px=0 metrics=(6.0, 14.0)
+capture: PASS gallery after void: the thumb block is inside the frame
+capture: PASS gallery after void: no star Ink in the block (0 of 400 px)
+capture: shot 03-enabled-hint-voids -> /tmp/opencode/acc6542/screenshots/03-enabled-hint-voids.png (error 0)
+TEL event=open time=1793932679.317 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+capture: PASS DBG.3: pack-004 opens again
+TEL event=ready time=1793932679.405 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932679.787 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932679.789 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932680.100 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932680.103 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932680.430 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932680.431 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932680.745 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932680.747 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932681.074 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932681.076 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932681.376 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932681.378 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932681.729 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932681.731 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932682.154 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932682.156 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932682.523 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932682.525 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932682.819 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932682.821 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932683.117 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932683.118 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932683.455 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932683.457 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932683.740 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932683.741 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932684.023 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932684.025 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932684.318 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932684.320 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932684.654 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932684.656 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932684.952 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932684.953 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932685.282 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932685.288 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932685.571 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932685.573 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932685.859 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932685.861 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932686.163 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932686.165 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932686.457 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932686.459 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932686.778 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932686.780 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932687.143 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932687.145 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932687.473 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932687.475 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932687.817 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932687.820 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932688.110 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932688.112 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932688.429 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932688.431 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932688.781 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932688.784 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932689.114 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932689.116 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932689.455 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932689.457 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932689.735 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932689.737 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932690.005 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932690.007 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932690.331 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932690.334 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932690.607 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932690.609 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932690.909 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932690.912 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932691.201 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932691.203 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932691.489 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932691.491 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932691.810 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932691.812 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=solved time=1793932692.121 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932692.124 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+capture: solve with the assist enabled but unused elapsed=0:12
+capture: PASS solve-and-pb: the solve with the assist enabled but unused reaches the result screen (view 'result')
+capture: solve with the assist enabled but unused before_elapsed=0
+capture: PASS solve-and-pb P4: an unused enable still bars hint-free on that solve
+capture: PASS US1.3: result C1 is available after the morph
+capture: PASS IN.back: result C1 routes back
+capture: PASS result C1: back to the gallery
+capture: PASS gallery: no star after the unsupervised solve
+capture: scrolled pack-004 into view
+capture: shot 04-unused-enable-no-star -> /tmp/opencode/acc6542/screenshots/04-unused-enable-no-star.png (error 0)
+TEL event=open time=1793932693.313 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+capture: PASS DBG.3: pack-004 opens for the re-earn
+TEL event=ready time=1793932693.406 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+capture: PASS solve-and-pb P4: a fresh attempt is eligible again
+TEL event=mark time=1793932693.768 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932693.771 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932694.064 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932694.066 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932694.375 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932694.377 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932694.654 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932694.656 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932694.950 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932694.952 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932695.300 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932695.303 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932695.629 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932695.632 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932695.900 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932695.902 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932696.197 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932696.200 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932696.493 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932696.498 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932696.782 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932696.785 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932697.061 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932697.064 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932697.340 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932697.342 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932697.644 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932697.647 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932697.931 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932697.933 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932698.237 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932698.239 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932698.561 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932698.564 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932698.970 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932698.973 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932699.306 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932699.309 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932699.661 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932699.667 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932699.978 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932699.980 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932700.299 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932700.301 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932700.617 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932700.620 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932700.944 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932700.946 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932701.279 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932701.282 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932701.578 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932701.581 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932701.899 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932701.902 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932702.231 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932702.234 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932702.555 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932702.558 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932702.887 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932702.889 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932703.244 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932703.248 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932703.584 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932703.587 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932703.877 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932703.879 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932704.207 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932704.209 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932704.544 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932704.546 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932704.867 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932704.869 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932705.173 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932705.176 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932705.491 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932705.493 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932705.815 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=commit time=1793932705.818 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=solved time=1793932706.204 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+TEL event=mark time=1793932706.217 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+capture: re-earn solve elapsed=0:12
+capture: PASS solve-and-pb: the re-earn solve reaches the result screen (view 'result')
+capture: re-earn solve before_elapsed=0
+capture: PASS solve-and-pb P4: a later clean solve re-earns hint-free
+capture: PASS US1.3: result C1 is available after the morph
+capture: PASS IN.back: result C1 routes back
+capture: PASS result C1: back to the gallery
+capture: PASS gallery: the re-earned tile shows the star again
+capture: scrolled pack-004 into view
+capture: shot 05-clean-solve-re-earns -> /tmp/opencode/acc6542/screenshots/05-clean-solve-re-earns.png (error 0)
+capture: PASS gallery-reset F2: C2 Reset fires on a completed tile
+capture: PASS gallery-reset S1: EX.confirm shows
+capture: shot 06-reset-confirm -> /tmp/opencode/acc6542/screenshots/06-reset-confirm.png (error 0)
+capture: PASS gallery-reset S2: Cancel dismisses the box
+capture: PASS gallery-reset P1: Cancel keeps ever-completed
+capture: PASS gallery-reset P1: Cancel keeps hint-free
+capture: PASS gallery-reset P1: Cancel keeps the PB
+capture: PASS gallery-reset S3: C2 Reset fires again
+TEL event=reset time=1793932708.022 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 outcome=pass
+capture: PASS gallery-reset P2: Confirm clears hint-free
+capture: PASS gallery-reset P2: Confirm clears ever-completed
+capture: PASS gallery-reset P2: Confirm clears the PB
+capture: PASS gallery: the reset tile shows no star
+capture: PASS gallery-reset P2: the tile returns to Default (got 'Not started')
+capture: scrolled pack-004 into view
+capture: star gallery after reset thumb=[P: (32.0, 572.0), S: (404.0, 404.0)] block=[P: (38, 586), S: (20, 20)] samples=400 ink_px=0 metrics=(6.0, 14.0)
+capture: PASS gallery after reset: the thumb block is inside the frame
+capture: PASS gallery after reset: no star Ink in the block (0 of 400 px)
+capture: shot 07-reset-clears-hint-free -> /tmp/opencode/acc6542/screenshots/07-reset-clears-hint-free.png (error 0)
+capture: state dump /tmp/opencode/acc6542/logs/state-pack-004.json
+capture: RESULT pass (7 shots, 0 checks failed)
+SEV level=info event=session-end time=1793932708.899 session=issue-654-accept build=main@377af2b story=PRG.PS1.8 message=
