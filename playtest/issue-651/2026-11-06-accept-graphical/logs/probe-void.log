@@ -1,0 +1,30 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.318 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 20.1.2, 256 bits)
+libasound.so.2: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libasound.so.2: cannot open shared object file: No such file or directory
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+SEV level=info event=session-start time=1793941165.158 session=issue-651-accept build=main@6a47af8 story=US1.8 message=
+capture: phase=void frame=(390, 844)
+TEL event=open time=1793941167.500 session=issue-651-accept build=main@6a47af8 story=US1.8 outcome=pass
+capture: PASS S6: pack-000 opens
+TEL event=ready time=1793941167.571 session=issue-651-accept build=main@6a47af8 story=US1.8 outcome=pass
+capture: PASS S6: the puzzle view is showing
+capture: PASS S6: the fresh attempt is hint-free eligible
+capture: PASS S6: no assist enabled yet
+capture: PASS S6: the puzzle shows its settings control
+capture: PASS S6: the puzzle pauses into settings
+capture: PASS S6: settings will return to the paused puzzle
+capture: PASS S6: C6 turns the multi-line assist on
+capture: PASS P5: the open attempt is no longer hint-free eligible
+capture: PASS P5: the shell latched the enable
+capture: shot 05-settings-paused-with-enable -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T045431149222Z/docs/playtest/evidence/issue-651/2026-11-06-accept-graphical/screenshots/05-settings-paused-with-enable.png (error 0)
+capture: PASS S6: Back resumes the puzzle
+capture: PASS P5: the void survives the return to the puzzle
+capture: shot 06-puzzle-after-enable -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T045431149222Z/docs/playtest/evidence/issue-651/2026-11-06-accept-graphical/screenshots/06-puzzle-after-enable.png (error 0)
+capture: state dump /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T045431149222Z/docs/playtest/evidence/issue-651/2026-11-06-accept-graphical/logs/state-pack-000.json
+capture: RESULT pass (2 shots, 0 checks failed)
+SEV level=info event=session-end time=1793941167.948 session=issue-651-accept build=main@6a47af8 story=US1.8 message=
