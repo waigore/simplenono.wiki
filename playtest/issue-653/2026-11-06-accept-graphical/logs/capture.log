@@ -1,0 +1,125 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.318 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 20.1.2, 256 bits)
+libasound.so.2: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libasound.so.2: cannot open shared object file: No such file or directory
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+SEV level=info event=session-start time=1793939261.431 session=issue-653-accept build=main@cb529d6 story=- message=
+capture: pack accepted=200
+TEL event=reset time=1793939264.712 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=open time=1793939264.877 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS DBG.3: pack-004 opens
+TEL event=ready time=1793939265.503 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS C3: Fill is the default tool
+TEL event=mark time=1793939265.915 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939265.918 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=mark time=1793939266.155 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939266.158 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=mark time=1793939266.456 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939266.462 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=mark time=1793939266.783 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939266.790 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS fixture: the run is filled
+capture: PASS settings C7: the line-level toggle turns on
+capture: PASS R4: the toggle reaches the open puzzle at once
+TEL event=mark time=1793939267.071 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939267.075 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS R1: the tap shades the shared max run [(6, 3), (6, 4), (6, 5), (6, 6)]
+capture: PASS C2: the fill tap still writes its own mark
+capture: PASS R2: the shade writes no mark
+capture: sample cell rect=[P: (168.0, 366.0), S: (23.0, 23.0)] center=(179, 377) image=(360, 640)
+capture: sample cell rect=[P: (191.0, 366.0), S: (23.0, 23.0)] center=(202, 377) image=(360, 640)
+capture: mobile shade paper_px=(0.851, 0.8784, 0.8941, 1.0) expected=(0.849, 0.878, 0.8949, 1.0) ink_px=(0.4667, 0.5137, 0.5451, 1.0) expected=(0.4661, 0.5127, 0.5473, 1.0)
+capture: PASS mobile shade: C9 #C2CDD4 at 0.55 over Paper
+capture: PASS mobile shade: C9 #C2CDD4 at 0.55 over Ink
+capture: PASS mobile shade: the mark under the shade stays readable (X2)
+capture: PASS mobile shade: the shade is visible on an empty cell
+capture: shot 01-mobile-shade-on-fill-tap -> /tmp/opencode/accept-653/screenshots/01-mobile-shade-on-fill-tap.png (error 0)
+TEL event=mark time=1793939267.484 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939267.490 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS R1: the trimmed case shades only the shared cell
+TEL event=mark time=1793939267.760 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939267.762 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS X1: an empty clue line shades nothing
+capture: shot 02-mobile-no-legal-run -> /tmp/opencode/accept-653/screenshots/02-mobile-no-legal-run.png (error 0)
+TEL event=mark time=1793939268.050 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939268.052 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS fixture: the shade shows before the toggle-off
+capture: PASS settings C7: the line-level toggle turns off
+capture: PASS R3: toggle off clears the shade
+capture: PASS R3: the marks are unchanged by the clear
+TEL event=mark time=1793939268.400 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939268.402 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS R3: a tap with the hint off derives no shade
+capture: shot 03-mobile-toggle-off-clears -> /tmp/opencode/accept-653/screenshots/03-mobile-toggle-off-clears.png (error 0)
+capture: PASS fixture: the toggle turns back on
+TEL event=mark time=1793939268.790 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939268.792 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS fixture: the shade shows under Fill
+capture: PASS C4: Cross selects
+capture: PASS R3: leaving Fill clears the shade
+TEL event=mark time=1793939269.131 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939269.133 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS R3: a Cross tap derives no shade
+capture: PASS C4: Cross still marks
+capture: shot 04-mobile-cross-tool-no-shade -> /tmp/opencode/accept-653/screenshots/04-mobile-cross-tool-no-shade.png (error 0)
+capture: PASS C3: Fill selects again
+capture: PASS settings C5: the single-line hint turns on
+TEL event=mark time=1793939269.735 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939269.738 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS R1: the hint-row tap shades [(5, 2), (5, 3)]
+capture: sample cell rect=[P: (168.0, 343.0), S: (23.0, 23.0)] center=(179, 354) image=(360, 640)
+capture: sample cell rect=[P: (122.0, 297.0), S: (23.0, 23.0)] center=(133, 308) image=(360, 640)
+capture: shade_px=(0.851, 0.8784, 0.8941, 1.0) hint_px=(0.4941, 0.5647, 0.6157, 1.0)
+capture: PASS K7: the shade is lighter than the hint overlay
+capture: PASS R8: the shade and the overlay read as distinct
+capture: shot 05-mobile-hint-and-shade-distinct -> /tmp/opencode/accept-653/screenshots/05-mobile-hint-and-shade-distinct.png (error 0)
+TEL event=mark time=1793939270.242 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939270.244 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS fixture: the shade shows before pause
+capture: PASS C6: pause opens settings
+capture: PASS settings C3: resume returns to the puzzle
+capture: observation pause/resume shade=[(6, 3), (6, 4), (6, 5), (6, 6)]
+TEL event=mark time=1793939270.511 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939270.513 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS fixture: the shade shows before the fresh attempt
+TEL event=leave time=1793939270.614 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939270.615 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS C1: leave returns to the gallery
+TEL event=open time=1793939271.226 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS DBG.3: the puzzle reopens
+TEL event=ready time=1793939271.424 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS R3: a fresh attempt carries no shade
+TEL event=reset time=1793939272.223 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=open time=1793939272.609 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS DBG.3: pack-004 opens
+TEL event=ready time=1793939272.859 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS C3: Fill is the default tool
+TEL event=mark time=1793939273.636 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939273.642 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=mark time=1793939274.072 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939274.074 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=mark time=1793939274.389 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939274.392 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=mark time=1793939274.685 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939274.688 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS desktop: the line-level toggle turns on
+TEL event=mark time=1793939275.013 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+TEL event=commit time=1793939275.017 session=issue-653-accept build=main@cb529d6 story=- outcome=pass
+capture: PASS desktop R1: the tap shades [(5, 0), (5, 1), (5, 2), (5, 3)]
+capture: PASS desktop C2: the tap writes its own mark
+capture: PASS desktop R2: the shade writes no mark
+capture: sample cell rect=[P: (500.0, 441.0), S: (40.0, 40.0)] center=(520, 461) image=(1280, 800)
+capture: sample cell rect=[P: (540.0, 441.0), S: (40.0, 40.0)] center=(560, 461) image=(1280, 800)
+capture: desktop shade paper_px=(0.851, 0.8784, 0.8941, 1.0) expected=(0.849, 0.878, 0.8949, 1.0) ink_px=(0.4667, 0.5137, 0.5451, 1.0) expected=(0.4661, 0.5127, 0.5473, 1.0)
+capture: PASS desktop shade: C9 #C2CDD4 at 0.55 over Paper
+capture: PASS desktop shade: C9 #C2CDD4 at 0.55 over Ink
+capture: PASS desktop shade: the mark under the shade stays readable (X2)
+capture: PASS desktop shade: the shade is visible on an empty cell
+capture: shot 06-desktop-shade-on-fill-tap -> /tmp/opencode/accept-653/screenshots/06-desktop-shade-on-fill-tap.png (error 0)
+capture: state dump /tmp/opencode/accept-653/logs/state-pack-004.json
+capture: RESULT pass (6 shots, 0 checks failed)
+SEV level=info event=session-end time=1793939275.469 session=issue-653-accept build=main@cb529d6 story=- message=
