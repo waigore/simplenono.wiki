@@ -1,0 +1,54 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.318 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 20.1.2, 256 bits)
+libasound.so.2: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libasound.so.2: cannot open shared object file: No such file or directory
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+SEV level=info event=session-start time=1793950284.146 session=issue-692-accept build=main@2126908 story=US1.8 message=
+capture: pack accepted=200
+capture: PASS gallery-layout P2: the narrow frame lays two columns
+capture: PASS gallery: pack-004 has a tile
+capture: PASS US1.8: the hint-free tile shows the star
+capture: PASS UIS.I1: the star is Gold (PAL.C10), got (0.651, 0.4863, 0.0, 1.0)
+capture: narrow thumb=404.0 star=51.0 inset=10.2 expected=50.5/10.1
+capture: PASS UIS.I1: narrow star is 1/8 of the thumb side (51.0 vs 50.5)
+capture: PASS UIS.I1: narrow star inset is 1/40 of the thumb side (10.2 vs 10.1)
+capture: PASS UIS.I1: narrow star is larger than the old 12 px (51.0)
+capture: PASS gallery-layout P4: the thumb is a square (aspect 1.00)
+capture: PASS gallery-layout P1: the tile fits inside the frame
+capture: PASS PER.R7: a non-hint-free tile shows no star
+capture: scrolled pack-004 into view
+capture: star narrow thumb=[P: (32.0, 572.0), S: (404.0, 404.0)] block=[P: (42, 582), S: (61, 61)] samples=3721 gold_px=687 metrics=(10.2, 51.0)
+capture: PASS narrow: the thumb block is inside the frame
+capture: PASS narrow: the star's Gold pixels are drawn (UIS.I1)
+capture: shot 01-narrow-gold-star -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T072453992091Z/docs/playtest/evidence/issue-692/2026-11-06-accept-graphical/screenshots/01-narrow-gold-star.png (error 0)
+capture: PASS gallery-layout P2: the wide frame lays four columns
+capture: PASS US1.8: the wide tile shows the star
+capture: PASS UIS.I1: the wide star is Gold (PAL.C10), got (0.651, 0.4863, 0.0, 1.0)
+capture: wide thumb=237.0 star=14.9 inset=6.0 expected=14.8
+capture: PASS UIS.I1: wide star is 1/16 of the thumb side (14.9 vs 14.8)
+capture: PASS UIS.I1: wide star stays near today's 14 px scale (14.9)
+capture: PASS gallery-layout P1: the wide tile fits inside the frame
+capture: scrolled pack-004 into view
+capture: star wide thumb=[P: (32.0, 185.0), S: (237.0, 237.0)] block=[P: (37, 190), S: (20, 20)] samples=400 gold_px=62 metrics=(5.975, 14.9375)
+capture: PASS wide: the thumb block is inside the frame
+capture: PASS wide: the star's Gold pixels are drawn (UIS.I1)
+capture: shot 02-wide-gold-star -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T072453992091Z/docs/playtest/evidence/issue-692/2026-11-06-accept-graphical/screenshots/02-wide-gold-star.png (error 0)
+capture: PASS gallery-reset F2: C2 Reset fires on a completed tile
+capture: PASS gallery-reset S1: EX.confirm shows
+TEL event=reset time=1793950288.947 session=issue-692-accept build=main@2126908 story=US1.8 outcome=pass
+capture: PASS gallery-reset P2: Confirm clears hint-free
+capture: PASS gallery-reset P2: Confirm clears ever-completed
+capture: PASS gallery: the reset tile shows no star
+capture: PASS gallery-reset P2: the tile returns to Default (got 'Not started')
+capture: scrolled pack-004 into view
+capture: star after reset thumb=[P: (32.0, 185.0), S: (237.0, 237.0)] block=[P: (37, 190), S: (20, 20)] samples=400 gold_px=0 metrics=(5.975, 14.9375)
+capture: PASS after reset: the thumb block is inside the frame
+capture: PASS after reset: no star Gold in the block (0 of 400 px)
+capture: shot 03-reset-clears-star -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T072453992091Z/docs/playtest/evidence/issue-692/2026-11-06-accept-graphical/screenshots/03-reset-clears-star.png (error 0)
+capture: state dump /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T072453992091Z/docs/playtest/evidence/issue-692/2026-11-06-accept-graphical/logs/state-attempt.json
+capture: RESULT pass (3 shots, 0 checks failed)
+SEV level=info event=session-end time=1793950289.635 session=issue-692-accept build=main@2126908 story=US1.8 message=
