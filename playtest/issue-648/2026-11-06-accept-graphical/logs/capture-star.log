@@ -1,0 +1,244 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.318 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 20.1.2, 256 bits)
+libasound.so.2: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libasound.so.2: cannot open shared object file: No such file or directory
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+SEV level=info event=session-start time=1793943063.087 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb message=
+capture: phase=star frame=(900, 1200)
+TEL event=reset time=1793943065.186 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=open time=1793943065.386 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+capture: PASS DBG.3: pack-004 opens
+TEL event=ready time=1793943065.834 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943066.174 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943066.176 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943066.459 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943066.461 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943066.724 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943066.726 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943066.981 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943066.983 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943067.194 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943067.195 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943067.390 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943067.391 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943067.608 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943067.610 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943067.806 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943067.808 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943068.022 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943068.030 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943068.247 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943068.248 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943068.433 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943068.435 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943068.620 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943068.621 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943068.803 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943068.806 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943069.000 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943069.002 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943069.193 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943069.195 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943069.378 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943069.380 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943069.573 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943069.575 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943069.763 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943069.765 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943069.946 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943069.949 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943070.138 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943070.140 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943070.340 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943070.342 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943070.536 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943070.538 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943070.774 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943070.776 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943070.987 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943070.989 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943071.215 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943071.217 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943071.477 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943071.479 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943071.787 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943071.789 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943072.020 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943072.022 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943072.246 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943072.247 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943072.468 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943072.471 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943072.701 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943072.703 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943072.942 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943072.944 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943073.144 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943073.145 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943073.365 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943073.367 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943073.615 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943073.616 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943073.833 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943073.835 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943074.077 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943074.078 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943074.371 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943074.373 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943074.626 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943074.627 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=solved time=1793943074.886 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943074.889 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+capture: clean solve elapsed=0:09
+capture: PASS solve-and-pb: the clean solve reaches the result screen (view 'result')
+capture: shot 11-clean-solve -> /home/waigore/simplenono/1/.orc/accept648-run/screenshots/11-clean-solve.png (error 0)
+capture: PASS solve-and-pb P1: the solve sets ever-completed
+capture: PASS solve-and-pb P4: a clean solve sets hint-free
+capture: PASS US1.3: result C1 is available after the morph
+capture: PASS IN.back: result C1 routes back
+capture: PASS result C1: back to the gallery
+capture: PASS O1: the gallery entry carries hint-free
+capture: PASS gallery: the hint-free tile shows the star
+capture: scrolled pack-004 into view
+capture: gallery size=(900.0, 1200.0) columns=2 widest=404.0 tile=(404.0, 596.0) thumb=[P: (32.0, 572.0), S: (404.0, 404.0)]
+capture: star gallery star thumb=[P: (32.0, 572.0), S: (404.0, 404.0)] block=[P: (38, 586), S: (20, 20)] samples=400 ink_px=18 metrics=(6.0, 14.0)
+capture: PASS gallery star: the thumb block is inside the frame
+capture: PASS gallery star: the star's Ink pixels are drawn (UIS.I1)
+capture: shot 12-gallery-star -> /home/waigore/simplenono/1/.orc/accept648-run/screenshots/12-gallery-star.png (error 0)
+TEL event=open time=1793943076.125 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+capture: PASS DBG.3: pack-004 reopens
+TEL event=ready time=1793943076.193 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+capture: PASS settings C5: enabling a hint works while paused
+capture: PASS solve-and-pb P4: the open attempt is no longer eligible
+capture: PASS solve-and-pb P4: enabling clears hint-free
+TEL event=leave time=1793943076.481 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943076.481 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+capture: PASS leave: C1 returns to the gallery
+capture: PASS O1: the gallery entry drops hint-free
+capture: PASS gallery: the voided tile shows no star
+capture: scrolled pack-004 into view
+capture: gallery size=(900.0, 1200.0) columns=2 widest=404.0 tile=(404.0, 596.0) thumb=[P: (32.0, 572.0), S: (404.0, 404.0)]
+capture: star gallery after void thumb=[P: (32.0, 572.0), S: (404.0, 404.0)] block=[P: (38, 586), S: (20, 20)] samples=400 ink_px=0 metrics=(6.0, 14.0)
+capture: PASS gallery after void: the thumb block is inside the frame
+capture: PASS gallery after void: no star Ink in the block (0 of 400 px)
+capture: shot 13-void-no-star -> /home/waigore/simplenono/1/.orc/accept648-run/screenshots/13-void-no-star.png (error 0)
+TEL event=open time=1793943077.184 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+capture: PASS DBG.3: pack-004 opens for the re-earn
+TEL event=ready time=1793943077.239 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+capture: PASS solve-and-pb P4: a fresh attempt is eligible again
+TEL event=mark time=1793943077.457 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943077.458 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943077.650 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943077.652 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943077.856 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943077.858 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943078.047 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943078.050 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943078.239 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943078.241 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943078.428 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943078.432 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943078.647 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943078.650 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943078.857 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943078.859 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943079.062 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943079.063 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943079.250 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943079.252 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943079.453 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943079.456 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943079.674 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943079.676 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943079.898 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943079.900 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943080.119 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943080.121 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943080.310 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943080.312 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943080.490 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943080.492 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943080.678 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943080.680 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943080.865 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943080.867 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943081.093 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943081.097 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943081.384 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943081.385 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943081.608 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943081.611 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943081.815 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943081.817 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943082.043 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943082.045 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943082.256 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943082.259 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943082.459 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943082.461 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943082.653 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943082.655 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943082.857 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943082.860 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943083.098 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943083.099 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943083.284 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943083.287 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943083.517 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943083.520 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943083.746 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943083.748 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943083.988 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943083.990 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943084.192 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943084.195 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943084.414 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943084.416 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943084.637 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943084.639 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943084.838 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943084.842 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943085.035 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943085.037 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943085.225 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943085.227 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943085.417 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=commit time=1793943085.419 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=solved time=1793943085.622 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+TEL event=mark time=1793943085.626 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+capture: re-earn solve elapsed=0:08
+capture: PASS solve-and-pb: the re-earn solve reaches the result screen (view 'result')
+capture: PASS solve-and-pb P4: a later clean solve re-earns
+capture: PASS US1.3: result C1 is available after the morph
+capture: PASS IN.back: result C1 routes back
+capture: PASS result C1: back to the gallery
+capture: PASS gallery: the re-earned tile shows the star again
+capture: scrolled pack-004 into view
+capture: shot 14-re-earn-star -> /home/waigore/simplenono/1/.orc/accept648-run/screenshots/14-re-earn-star.png (error 0)
+capture: PASS gallery-reset F2: C2 Reset fires on a completed tile
+capture: PASS gallery-reset S1: EX.confirm shows
+capture: shot 15-reset-confirm -> /home/waigore/simplenono/1/.orc/accept648-run/screenshots/15-reset-confirm.png (error 0)
+capture: PASS gallery-reset S2: Cancel dismisses the box
+capture: PASS gallery-reset P1: Cancel keeps ever-completed
+capture: PASS gallery-reset P1: Cancel keeps hint-free
+capture: PASS gallery-reset P1: Cancel keeps the PB
+capture: PASS gallery-reset S3: C2 Reset fires again
+TEL event=reset time=1793943086.721 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb outcome=pass
+capture: PASS gallery-reset P2: Confirm clears hint-free
+capture: PASS gallery-reset P2: Confirm clears ever-completed
+capture: PASS gallery-reset P2: Confirm clears the PB
+capture: PASS gallery: the reset tile shows no star
+capture: PASS gallery-reset P2: the tile returns to Default (got 'Not started')
+capture: scrolled pack-004 into view
+capture: gallery size=(900.0, 1200.0) columns=2 widest=404.0 tile=(404.0, 546.0) thumb=[P: (32.0, 572.0), S: (404.0, 404.0)]
+capture: star gallery after reset thumb=[P: (32.0, 572.0), S: (404.0, 404.0)] block=[P: (38, 586), S: (20, 20)] samples=400 ink_px=0 metrics=(6.0, 14.0)
+capture: PASS gallery after reset: the thumb block is inside the frame
+capture: PASS gallery after reset: no star Ink in the block (0 of 400 px)
+capture: shot 16-reset-cleared -> /home/waigore/simplenono/1/.orc/accept648-run/screenshots/16-reset-cleared.png (error 0)
+capture: state dump /home/waigore/simplenono/1/.orc/accept648-run/logs/state-pack-004.json
+capture: RESULT pass (6 shots, 0 checks failed)
+SEV level=info event=session-end time=1793943087.325 session=issue-648-accept build=main@ffb6e29 story=PTD-solve-and-pb message=

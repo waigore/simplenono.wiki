@@ -1,0 +1,129 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.318 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 20.1.2, 256 bits)
+libasound.so.2: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libasound.so.2: cannot open shared object file: No such file or directory
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+SEV level=info event=session-start time=1793943093.107 session=issue-648-accept build=main@ffb6e29 story=PTU-settings message=
+capture: phase=desktop frame=(1280, 800)
+capture: PASS desktop: settings opens
+capture: PASS desktop: C4 is absent
+capture: PASS desktop: C5 is visible
+capture: PASS desktop: C6 is visible
+capture: PASS desktop: C7 is visible
+capture: shot desktop-01-settings -> /home/waigore/simplenono/1/.orc/accept648-run/screenshots/desktop-01-settings.png (error 0)
+TEL event=open time=1793943096.278 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+capture: PASS desktop: pack-000 opens
+TEL event=ready time=1793943096.389 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+capture: PASS desktop: C5 turns the single-line assist on
+capture: PASS desktop: F8 fill ghosts at r3c8
+capture: shot desktop-02-overlays -> /home/waigore/simplenono/1/.orc/accept648-run/screenshots/desktop-02-overlays.png (error 0)
+capture: PASS desktop: C5 turns the single-line assist off
+capture: PASS desktop: C7 turns the line-fillable assist on
+capture: PASS desktop: Fill is selected
+TEL event=mark time=1793943097.005 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943097.007 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+capture: desktop fillable shade at r5c4 pixel=(0.851, 0.8784, 0.8941, 1.0) expected=(0.849, 0.878, 0.8949, 1.0)
+capture: PASS desktop fillable shade: the drawn shade matches C9 ((0.851, 0.8784, 0.8941, 1.0) vs (0.849, 0.878, 0.8949, 1.0))
+capture: PASS desktop fillable shade: the shade reads distinct from the C8 ghost
+capture: shot desktop-03-shade -> /home/waigore/simplenono/1/.orc/accept648-run/screenshots/desktop-03-shade.png (error 0)
+TEL event=leave time=1793943097.300 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943097.301 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=reset time=1793943097.574 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=open time=1793943097.768 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+capture: PASS desktop: pack-005 opens
+TEL event=ready time=1793943097.875 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943098.131 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943098.132 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943098.354 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943098.355 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943098.594 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943098.596 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943098.868 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943098.870 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943099.088 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943099.090 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943099.341 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943099.343 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943099.576 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943099.578 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943099.806 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943099.807 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943100.071 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943100.072 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943100.457 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943100.460 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943100.706 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943100.707 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943100.925 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943100.927 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943101.139 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943101.140 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943101.384 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943101.386 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943101.643 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943101.648 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943102.043 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943102.045 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943102.302 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943102.304 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943102.529 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943102.531 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943102.762 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943102.764 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943102.970 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943102.972 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943103.178 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943103.180 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943103.488 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943103.490 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943103.731 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943103.733 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943103.970 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943103.972 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943104.233 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943104.234 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943104.443 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943104.445 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943104.678 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943104.680 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943104.903 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943104.905 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943105.121 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943105.122 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943105.311 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943105.312 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943105.504 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943105.505 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943105.690 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943105.693 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943105.874 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943105.875 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943106.067 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943106.068 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943106.268 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943106.269 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943106.461 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943106.463 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943106.667 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=commit time=1793943106.668 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=solved time=1793943106.894 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+TEL event=mark time=1793943106.897 session=issue-648-accept build=main@ffb6e29 story=PTU-settings outcome=pass
+capture: desktop clean solve elapsed=0:01
+capture: PASS solve-and-pb: the desktop clean solve reaches the result screen (view 'result')
+capture: PASS US1.3: result C1 is available after the morph
+capture: PASS IN.back: result C1 routes back
+capture: PASS result C1: back to the gallery
+capture: PASS desktop: the hint-free tile shows the star
+capture: scrolled pack-005 into view
+capture: gallery size=(1280.0, 800.0) columns=4 widest=287.0 tile=(287.0, 433.0) thumb=[P: (339.0, 335.0), S: (287.0, 287.0)]
+capture: star desktop gallery star thumb=[P: (339.0, 335.0), S: (287.0, 287.0)] block=[P: (345, 349), S: (20, 20)] samples=400 ink_px=18 metrics=(6.0, 14.0)
+capture: PASS desktop gallery star: the thumb block is inside the frame
+capture: PASS desktop gallery star: the star's Ink pixels are drawn (UIS.I1)
+capture: shot desktop-04-gallery-star -> /home/waigore/simplenono/1/.orc/accept648-run/screenshots/desktop-04-gallery-star.png (error 0)
+capture: state dump /home/waigore/simplenono/1/.orc/accept648-run/logs/state-pack-005.json
+capture: RESULT pass (4 shots, 0 checks failed)
+SEV level=info event=session-end time=1793943107.759 session=issue-648-accept build=main@ffb6e29 story=PTU-settings message=
