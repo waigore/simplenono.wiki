@@ -1,0 +1,296 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.318 - Forward+ - Using Device #0: Unknown - llvmpipe (LLVM 20.1.2, 256 bits)
+libasound.so.2: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libpulse.so.0: cannot open shared object file: No such file or directory
+libasound.so.2: cannot open shared object file: No such file or directory
+WARNING: All audio drivers failed, falling back to the dummy driver.
+     at: initialize (servers/audio/audio_server.cpp:258)
+
+SEV level=info event=session-start time=1793973117.441 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle message=
+TEL event=open time=1793973119.414 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS open pack-000
+TEL event=ready time=1793973119.663 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS 10x10 desktop: the board exists
+capture: PASS 10x10 desktop: the board has a cell side
+capture: PASS 10x10 desktop: boundary 0 (the outer edge) is Rule
+capture: PASS 10x10 desktop: the far outer edge is Rule
+capture: PASS 10x10 desktop: boundary 1 is Rule
+capture: PASS 10x10 desktop: boundary 2 is Rule
+capture: PASS 10x10 desktop: boundary 3 is Rule
+capture: PASS 10x10 desktop: boundary 4 is Rule
+capture: PASS 10x10 desktop: boundary 5 is Major
+capture: PASS 10x10 desktop: boundary 6 is Rule
+capture: PASS 10x10 desktop: boundary 7 is Rule
+capture: PASS 10x10 desktop: boundary 8 is Rule
+capture: PASS 10x10 desktop: boundary 9 is Rule
+capture: PASS 10x10 desktop: 1 major boundaries per axis (got 1)
+capture: PASS 10x10 desktop: every cell carries the boundary kinds
+capture: PASS 10x10 desktop: the major edge draws PresentationPalette.MAJOR
+capture: PASS 10x10 desktop: the minor edge draws PresentationPalette.RULE
+capture: PASS 10x10 desktop: PAL.C7 is darker than PAL.C4
+capture: shot 01-10x10-desktop -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T134357179321Z/docs/playtest/evidence/issue-706/2026-11-06-accept-graphical/screenshots/01-10x10-desktop.png (error 0)
+capture: PASS 10x10 desktop: both boundary lines are in frame
+capture: PASS 10x10 desktop: the 5-cell boundary is visibly darker than a minor boundary
+capture: PASS 10x10 desktop: the major line is PAL.C7
+capture: PASS 10x10 desktop: the minor line is PAL.C4
+TEL event=open time=1793973119.987 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS open pack-180
+TEL event=ready time=1793973120.286 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS 20x20 desktop: the board exists
+capture: PASS 20x20 desktop: the board has a cell side
+capture: PASS 20x20 desktop: boundary 0 (the outer edge) is Rule
+capture: PASS 20x20 desktop: the far outer edge is Rule
+capture: PASS 20x20 desktop: boundary 1 is Rule
+capture: PASS 20x20 desktop: boundary 2 is Rule
+capture: PASS 20x20 desktop: boundary 3 is Rule
+capture: PASS 20x20 desktop: boundary 4 is Rule
+capture: PASS 20x20 desktop: boundary 5 is Major
+capture: PASS 20x20 desktop: boundary 6 is Rule
+capture: PASS 20x20 desktop: boundary 7 is Rule
+capture: PASS 20x20 desktop: boundary 8 is Rule
+capture: PASS 20x20 desktop: boundary 9 is Rule
+capture: PASS 20x20 desktop: boundary 10 is Major
+capture: PASS 20x20 desktop: boundary 11 is Rule
+capture: PASS 20x20 desktop: boundary 12 is Rule
+capture: PASS 20x20 desktop: boundary 13 is Rule
+capture: PASS 20x20 desktop: boundary 14 is Rule
+capture: PASS 20x20 desktop: boundary 15 is Major
+capture: PASS 20x20 desktop: boundary 16 is Rule
+capture: PASS 20x20 desktop: boundary 17 is Rule
+capture: PASS 20x20 desktop: boundary 18 is Rule
+capture: PASS 20x20 desktop: boundary 19 is Rule
+capture: PASS 20x20 desktop: 3 major boundaries per axis (got 3)
+capture: PASS 20x20 desktop: every cell carries the boundary kinds
+capture: PASS 20x20 desktop: the major edge draws PresentationPalette.MAJOR
+capture: PASS 20x20 desktop: the minor edge draws PresentationPalette.RULE
+capture: PASS 20x20 desktop: PAL.C7 is darker than PAL.C4
+capture: shot 02-20x20-desktop -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T134357179321Z/docs/playtest/evidence/issue-706/2026-11-06-accept-graphical/screenshots/02-20x20-desktop.png (error 0)
+capture: PASS 20x20 desktop: both boundary lines are in frame
+capture: PASS 20x20 desktop: the 5-cell boundary is visibly darker than a minor boundary
+capture: PASS 20x20 desktop: the major line is PAL.C7
+capture: PASS 20x20 desktop: the minor line is PAL.C4
+TEL event=open time=1793973120.949 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS open pack-010
+TEL event=ready time=1793973121.264 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS 15x15 desktop: the board exists
+capture: PASS 15x15 desktop: the board has a cell side
+capture: PASS 15x15 desktop: boundary 0 (the outer edge) is Rule
+capture: PASS 15x15 desktop: the far outer edge is Rule
+capture: PASS 15x15 desktop: boundary 1 is Rule
+capture: PASS 15x15 desktop: boundary 2 is Rule
+capture: PASS 15x15 desktop: boundary 3 is Rule
+capture: PASS 15x15 desktop: boundary 4 is Rule
+capture: PASS 15x15 desktop: boundary 5 is Major
+capture: PASS 15x15 desktop: boundary 6 is Rule
+capture: PASS 15x15 desktop: boundary 7 is Rule
+capture: PASS 15x15 desktop: boundary 8 is Rule
+capture: PASS 15x15 desktop: boundary 9 is Rule
+capture: PASS 15x15 desktop: boundary 10 is Major
+capture: PASS 15x15 desktop: boundary 11 is Rule
+capture: PASS 15x15 desktop: boundary 12 is Rule
+capture: PASS 15x15 desktop: boundary 13 is Rule
+capture: PASS 15x15 desktop: boundary 14 is Rule
+capture: PASS 15x15 desktop: 2 major boundaries per axis (got 2)
+capture: PASS 15x15 desktop: every cell carries the boundary kinds
+capture: PASS 15x15 desktop: the major edge draws PresentationPalette.MAJOR
+capture: PASS 15x15 desktop: the minor edge draws PresentationPalette.RULE
+capture: PASS 15x15 desktop: PAL.C7 is darker than PAL.C4
+capture: shot 03-15x15-desktop -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T134357179321Z/docs/playtest/evidence/issue-706/2026-11-06-accept-graphical/screenshots/03-15x15-desktop.png (error 0)
+capture: PASS 15x15 desktop: both boundary lines are in frame
+capture: PASS 15x15 desktop: the 5-cell boundary is visibly darker than a minor boundary
+capture: PASS 15x15 desktop: the major line is PAL.C7
+capture: PASS 15x15 desktop: the minor line is PAL.C4
+TEL event=open time=1793973121.814 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS open pack-000
+TEL event=ready time=1793973122.006 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS 10x10 mobile portrait: the board exists
+capture: PASS 10x10 mobile portrait: the board has a cell side
+capture: PASS 10x10 mobile portrait: boundary 0 (the outer edge) is Rule
+capture: PASS 10x10 mobile portrait: the far outer edge is Rule
+capture: PASS 10x10 mobile portrait: boundary 1 is Rule
+capture: PASS 10x10 mobile portrait: boundary 2 is Rule
+capture: PASS 10x10 mobile portrait: boundary 3 is Rule
+capture: PASS 10x10 mobile portrait: boundary 4 is Rule
+capture: PASS 10x10 mobile portrait: boundary 5 is Major
+capture: PASS 10x10 mobile portrait: boundary 6 is Rule
+capture: PASS 10x10 mobile portrait: boundary 7 is Rule
+capture: PASS 10x10 mobile portrait: boundary 8 is Rule
+capture: PASS 10x10 mobile portrait: boundary 9 is Rule
+capture: PASS 10x10 mobile portrait: 1 major boundaries per axis (got 1)
+capture: PASS 10x10 mobile portrait: every cell carries the boundary kinds
+capture: PASS 10x10 mobile portrait: the major edge draws PresentationPalette.MAJOR
+capture: PASS 10x10 mobile portrait: the minor edge draws PresentationPalette.RULE
+capture: PASS 10x10 mobile portrait: PAL.C7 is darker than PAL.C4
+capture: shot 04-10x10-mobile-portrait -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T134357179321Z/docs/playtest/evidence/issue-706/2026-11-06-accept-graphical/screenshots/04-10x10-mobile-portrait.png (error 0)
+capture: PASS 10x10 mobile portrait: both boundary lines are in frame
+capture: PASS 10x10 mobile portrait: the 5-cell boundary is visibly darker than a minor boundary
+capture: PASS 10x10 mobile portrait: the major line is PAL.C7
+capture: PASS 10x10 mobile portrait: the minor line is PAL.C4
+TEL event=open time=1793973122.324 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS open pack-180
+TEL event=ready time=1793973122.580 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS 20x20 mobile portrait: the board exists
+capture: PASS 20x20 mobile portrait: the board has a cell side
+capture: PASS 20x20 mobile portrait: boundary 0 (the outer edge) is Rule
+capture: PASS 20x20 mobile portrait: the far outer edge is Rule
+capture: PASS 20x20 mobile portrait: boundary 1 is Rule
+capture: PASS 20x20 mobile portrait: boundary 2 is Rule
+capture: PASS 20x20 mobile portrait: boundary 3 is Rule
+capture: PASS 20x20 mobile portrait: boundary 4 is Rule
+capture: PASS 20x20 mobile portrait: boundary 5 is Major
+capture: PASS 20x20 mobile portrait: boundary 6 is Rule
+capture: PASS 20x20 mobile portrait: boundary 7 is Rule
+capture: PASS 20x20 mobile portrait: boundary 8 is Rule
+capture: PASS 20x20 mobile portrait: boundary 9 is Rule
+capture: PASS 20x20 mobile portrait: boundary 10 is Major
+capture: PASS 20x20 mobile portrait: boundary 11 is Rule
+capture: PASS 20x20 mobile portrait: boundary 12 is Rule
+capture: PASS 20x20 mobile portrait: boundary 13 is Rule
+capture: PASS 20x20 mobile portrait: boundary 14 is Rule
+capture: PASS 20x20 mobile portrait: boundary 15 is Major
+capture: PASS 20x20 mobile portrait: boundary 16 is Rule
+capture: PASS 20x20 mobile portrait: boundary 17 is Rule
+capture: PASS 20x20 mobile portrait: boundary 18 is Rule
+capture: PASS 20x20 mobile portrait: boundary 19 is Rule
+capture: PASS 20x20 mobile portrait: 3 major boundaries per axis (got 3)
+capture: PASS 20x20 mobile portrait: every cell carries the boundary kinds
+capture: PASS 20x20 mobile portrait: the major edge draws PresentationPalette.MAJOR
+capture: PASS 20x20 mobile portrait: the minor edge draws PresentationPalette.RULE
+capture: PASS 20x20 mobile portrait: PAL.C7 is darker than PAL.C4
+capture: PASS play-puzzle P3: the 20x20 board fits the portrait frame
+capture: shot 05-20x20-mobile-portrait -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T134357179321Z/docs/playtest/evidence/issue-706/2026-11-06-accept-graphical/screenshots/05-20x20-mobile-portrait.png (error 0)
+capture: PASS 20x20 mobile portrait: both boundary lines are in frame
+capture: PASS 20x20 mobile portrait: the 5-cell boundary is visibly darker than a minor boundary
+capture: PASS 20x20 mobile portrait: the major line is PAL.C7
+capture: PASS 20x20 mobile portrait: the minor line is PAL.C4
+capture: PASS 20x20 mobile landscape: the board exists
+capture: PASS 20x20 mobile landscape: the board has a cell side
+capture: PASS 20x20 mobile landscape: boundary 0 (the outer edge) is Rule
+capture: PASS 20x20 mobile landscape: the far outer edge is Rule
+capture: PASS 20x20 mobile landscape: boundary 1 is Rule
+capture: PASS 20x20 mobile landscape: boundary 2 is Rule
+capture: PASS 20x20 mobile landscape: boundary 3 is Rule
+capture: PASS 20x20 mobile landscape: boundary 4 is Rule
+capture: PASS 20x20 mobile landscape: boundary 5 is Major
+capture: PASS 20x20 mobile landscape: boundary 6 is Rule
+capture: PASS 20x20 mobile landscape: boundary 7 is Rule
+capture: PASS 20x20 mobile landscape: boundary 8 is Rule
+capture: PASS 20x20 mobile landscape: boundary 9 is Rule
+capture: PASS 20x20 mobile landscape: boundary 10 is Major
+capture: PASS 20x20 mobile landscape: boundary 11 is Rule
+capture: PASS 20x20 mobile landscape: boundary 12 is Rule
+capture: PASS 20x20 mobile landscape: boundary 13 is Rule
+capture: PASS 20x20 mobile landscape: boundary 14 is Rule
+capture: PASS 20x20 mobile landscape: boundary 15 is Major
+capture: PASS 20x20 mobile landscape: boundary 16 is Rule
+capture: PASS 20x20 mobile landscape: boundary 17 is Rule
+capture: PASS 20x20 mobile landscape: boundary 18 is Rule
+capture: PASS 20x20 mobile landscape: boundary 19 is Rule
+capture: PASS 20x20 mobile landscape: 3 major boundaries per axis (got 3)
+capture: PASS 20x20 mobile landscape: every cell carries the boundary kinds
+capture: PASS 20x20 mobile landscape: the major edge draws PresentationPalette.MAJOR
+capture: PASS 20x20 mobile landscape: the minor edge draws PresentationPalette.RULE
+capture: PASS 20x20 mobile landscape: PAL.C7 is darker than PAL.C4
+capture: PASS play-puzzle P3: the 20x20 board fits the landscape frame
+capture: shot 06-20x20-mobile-landscape -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T134357179321Z/docs/playtest/evidence/issue-706/2026-11-06-accept-graphical/screenshots/06-20x20-mobile-landscape.png (error 0)
+capture: PASS 20x20 mobile landscape: both boundary lines are in frame
+capture: PASS 20x20 mobile landscape: the 5-cell boundary is visibly darker than a minor boundary
+capture: PASS 20x20 mobile landscape: the major line is PAL.C7
+capture: PASS 20x20 mobile landscape: the minor line is PAL.C4
+TEL event=open time=1793973123.668 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS open pack-000
+TEL event=ready time=1793973123.865 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.038 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.041 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.103 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.106 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.158 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.166 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.223 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.226 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.280 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.283 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.336 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.338 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.415 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.418 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.480 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.483 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.540 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.542 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.604 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.609 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.684 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.687 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.751 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.755 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.830 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.834 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.900 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.903 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973124.955 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973124.958 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.029 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.031 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.085 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.090 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.151 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.153 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.211 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.214 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.299 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.302 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.373 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.376 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.465 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.468 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.532 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.535 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.600 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.604 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.674 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.677 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.746 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.748 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.819 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.822 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.884 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.887 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973125.943 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973125.947 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.010 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973126.014 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.099 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973126.101 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.164 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973126.167 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.233 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973126.236 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.302 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973126.305 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.365 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973126.368 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.429 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973126.432 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.493 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973126.497 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.551 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973126.553 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.612 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973126.615 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.671 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=commit time=1793973126.674 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=solved time=1793973126.787 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+TEL event=mark time=1793973126.790 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle outcome=pass
+capture: PASS play-puzzle P1: the last fill leaves for UI-result
+capture: PASS play-puzzle P1: the result screen is shown
+capture: shot 07-result -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T134357179321Z/docs/playtest/evidence/issue-706/2026-11-06-accept-graphical/screenshots/07-result.png (error 0)
+capture: PASS play-puzzle P1: UI-result.C1 Back returns to the gallery
+capture: PASS play-puzzle P1: the gallery is shown after Back
+capture: PASS play-puzzle P2: the solved puzzle keeps its tile
+capture: PASS play-puzzle P2: the solved puzzle reads Done (Done)
+capture: shot 08-gallery-ever-completed -> /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T134357179321Z/docs/playtest/evidence/issue-706/2026-11-06-accept-graphical/screenshots/08-gallery-ever-completed.png (error 0)
+capture: state dump /home/waigore/simplenono/1/.orc/worktrees/issue-workflow-accept-agent-1-20261106T134357179321Z/docs/playtest/evidence/issue-706/2026-11-06-accept-graphical/logs/state-pack-000.json
+capture: RESULT pass (8 shots, 0 checks failed)
+SEV level=info event=session-end time=1793973127.935 session=issue-706-accept build=main@5bf6d88 story=UI-puzzle message=
